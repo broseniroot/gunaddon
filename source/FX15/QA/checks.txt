@@ -1,0 +1,4 @@
+PASS: actual vanilla Particle + production render method at 68 sample times; two distinct temporal cells; correct atlas bounds, finite values, reduced particles, fade, expiry; max 48 vertices per effect. No game window.
+PASS: previous FX15 client safely upgraded, original FX14 restored.
+PASS: FX14 detection, genuine FX15 install, status, idempotence, byte-identical rollback, unknown file refused; neighboring file and settings preserved.
+Live Minecraft, Windows, Vega 8 and in-game GPU rendering: NOT TESTED.

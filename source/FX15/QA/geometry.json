@@ -1,0 +1,9 @@
+{
+  "source": "Art12 canonical, mode ECLIPSE, native optic additively mounted",
+  "quads": {
+    "body": 2175,
+    "optic": 695
+  },
+  "socket": "muzzle_pos",
+  "occluded_player_proxy_and_reticle_planes_skipped": true
+}
