@@ -1,0 +1,8 @@
+e6cc8edd00b688a6cb76edef5c9791f131dcf2ff8afb781e9640b390a67bfcfe  01-RC3-Editable-Core-and-Art-1.zip
+1d0e932a4c021b32ff5f669e8be4a582abc54f6aea87a4de0ffe78b138d4675f  01-RC3-Editable-Core-and-Art-2.zip
+a36e6b437b130f5c13dc6db9c2ed02656bab7ae87c61190d9bd64b26e6147ec9  03-RC3-Recorded-Audio-1.zip
+f391d5c18b7d339061213d4dd45d2a20ebeb9336821f79d2275a4647ed08918d  03-RC3-Recorded-Audio-2.zip
+f8dde89a93f2845c2e736489258dd5eb925ca85a83fbb5dc58caf3677f60b5eb  03-RC3-Recorded-Audio-3.zip
+0ade1be7c98a01d744fd0ccc846ceffd6e7e73e1b3b62b8b8bf8173c5049952a  04-Art05-Blockbench-Models-1.zip
+194507fa3637308b949a468110edc5da3893d2f56a0f68bbaa7a5154ec353d08  04-Art05-Blockbench-Models-2.zip
+6401c2db58e2782301dfc807615d9c3783156d4b4893f7010cb834d192620772  05-Art12-FX13-FX14-FX15.zip

@@ -1,8 +1,9 @@
-# Скачать исходники и медиа
+# Скачать «Полярис»
 
-1. [Полная резервная копия всех 3301 файлов непосредственно в этом репозитории, с инструкцией восстановления](recovery/README.md).
-2. [Редактируемые модели Blockbench (Art05)](revisions/Art05/Kordon-Precision-Art5-Model-Source.zip) и [последняя графика прицела Art12](revisions/Art12/Polaris-Art12-Design-Source.zip).
-3. [Редактируемые файлы и Blender-сцена последнего эффекта FX15 (ZIP)](revisions/FX15/Polaris-Eclipse-FX15-Source.zip), [фильм с моделью](revisions/FX15/Polaris-Eclipse-FX15-Film.mp4).
-4. [Исходное ТЗ](requirements/MASTER-SPEC-v2-RU.md), [40 последующих пожеланий](requirements/REQUESTS-RU.md), [перечень материалов](docs/source-inventory.json).
+**Последние исходники на FX15:** [скачать одним ZIP на GitHub](https://github.com/broseniroot/gunaddon/archive/ed9c174a0e99a89cd23e6aa6318142749a5ed21b.zip) (внутри восемь обычных архивов с 910 файлами), или [выбрать нужный раздел](latest/README.md). Распакуйте их в один пустой каталог: склеивать архивы не нужно.
 
-Ролик FX15 — студийный рендер, не игровой тест.
+**Все версии, история и медиа:** [полный Git-снимок 3301 файла, с проверкой и восстановлением](recovery/README.md).
+
+[Модель Blockbench Art05](revisions/Art05/Kordon-Precision-Art5-Model-Source.zip), [последняя графика прицела Art12](revisions/Art12/Polaris-Art12-Design-Source.zip), [исходники эффекта FX15](revisions/FX15/Polaris-Eclipse-FX15-Source.zip), [студийное видеопревью](revisions/FX15/Polaris-Eclipse-FX15-Film.mp4).
+
+[Полное ТЗ](requirements/MASTER-SPEC-v2-RU.md) · [40 последующих запросов](requirements/REQUESTS-RU.md) · [куда попал каждый материал](docs/source-inventory.json).
