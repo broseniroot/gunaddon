@@ -1,16 +1,23 @@
 # КСВ-12 «Полярис» · Kordon Precision
 
-Приватный архив аддона для Minecraft Java 1.20.1 / Forge 47.4.23 / TaCZ 1.2.0-hotfix2. Вымышленная КСВ-12, образец **047**, НИИ «Меридиан». Это не копия действующего сервера и не установщик всей сборки.
+**Текущая художественная версия аддона Minecraft: FX26.** Forge 1.20.1 / 47.4.23, TaCZ 1.2.0-hotfix2. Репозиторий содержит аддон и его историю, а не игровой сервер или полный модпак.
 
-**[Скачать последние исходники или полную историю →](DOWNLOADS.md)**
+- [Три модели FX26 для Blockbench](updates/FX16-FX26/models/) · [Редактируемый комплект FX26](updates/FX16-FX26/FX26/Polaris-FX26-Public-Source.zip)
+- [Патч FX26 поверх FX25](updates/FX16-FX26/FX26/Kordon-Precision-FX26-Client-Patch.zip). **Не самостоятельная установка.** [Весь порядок обновления и перечень материалов](updates/FX16-FX26/README.md)
+- [Ближний план стекла в движении](updates/FX16-FX26/FX26/Polaris-FX26-Lens-Closeups.mp4) · [Сравнение](updates/FX16-FX26/FX26/Polaris-FX26-Glass-Seams.jpg) · [Полный студийный каталог анимаций FX21](updates/FX16-FX26/FX21/Polaris-FX21-All-Animations-Mobile.mp4)
+- [Скачать прежнюю базу и новые материалы](DOWNLOADS.md) · [SHA-256 новых файлов](updates/FX16-FX26/SHA256SUMS.txt)
+
+Видео сняты в студийной сцене. **Проверка FX26 в живом клиенте Minecraft и замер FPS на Vega 8 не подтверждены.**
+
+## Архив: базовый срез FX15 и ранние версии
 
 | Что нужно | Где смотреть |
 |---|---|
-| Редактируемый актуальный комплект, 910 файлов: RC3, полная модель Art05, последний прицел Art12, FX13–15 | [Скачать срез FX15 по разделам или одним ZIP](DOWNLOADS.md) |
-| Вообще всё: исходники и выпуски, ранние варианты, видео, черновики, рендеры, исходное ТЗ и последующие запросы | [Полный восстановимый Git-снимок — 3301 файл](recovery/README.md) |
+| Редактируемый базовый комплект FX15, 910 файлов: RC3, полная модель Art05, последний прицел Art12, FX13–15 | [Скачать срез FX15 по разделам или одним ZIP](DOWNLOADS.md) |
+| До FX15: исходники и выпуски, ранние варианты, видео, черновики, рендеры, исходное ТЗ и последующие запросы | [Полный восстановимый Git-снимок — 3301 файл](recovery/README.md) |
 | Открыть описания и редактируемый код прямо в браузере | [RC3](source/RC3), [Art05](source/Art05), [Art12](source/Art12), [FX15](source/FX15) |
 | Открыть модель в Blockbench | [Полный архив Art05](revisions/Art05/Kordon-Precision-Art5-Model-Source.zip) |
-| Посмотреть последнее «Затмение» | [Фильм](revisions/FX15/Polaris-Eclipse-FX15-Film.mp4), [первое лицо](revisions/FX15/Polaris-Eclipse-FX15-FPV.mp4), [сцена Blender](source/FX15/out/Polaris-Eclipse-FX15-Studio.blend) |
+| Посмотреть «Затмение» в FX15 | [Фильм](revisions/FX15/Polaris-Eclipse-FX15-Film.mp4), [первое лицо](revisions/FX15/Polaris-Eclipse-FX15-FPV.mp4), [сцена Blender](source/FX15/out/Polaris-Eclipse-FX15-Studio.blend) |
 | Проверить, что просил пользователь | [ТЗ v2](requirements/MASTER-SPEC-v2-RU.md), [40 позднейших запросов](requirements/REQUESTS-RU.md), [реестр материалов](docs/source-inventory.json) |
 
 **Важно:** часть старых или крупных материалов хранится только в полном Git-снимке, а не отдельным файлом в веб-дереве. Для полного восстановления скачайте репозиторий, запустите [скрипт проверки и сборки](recovery/README.md) и клонируйте полученный bundle. Из корня **восстановленного** снимка `sha256sum -c MANIFEST.sha256` проверяет его содержимое. Это проверено в чистой копии.
