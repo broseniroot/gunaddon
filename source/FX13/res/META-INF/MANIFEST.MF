@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+MixinConfigs: kordonfx13.mixins.json
+Implementation-Title: Polaris Eclipse Surface Film
+Implementation-Version: 0.13.0
+

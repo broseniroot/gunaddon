@@ -1,0 +1,9 @@
+{
+  "name": "kordon_precision.horizon24",
+  "tooltip": "kordon_precision.horizon24.desc",
+  "data": "kordon_precision:horizon24_data",
+  "display": "kordon_precision:horizon24_display",
+  "type": "scope",
+  "hidden": false,
+  "sort": 47
+}

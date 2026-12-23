@@ -1,0 +1,8 @@
+{
+  "name": "kordon_precision.polaris.name",
+  "tooltip": "kordon_precision.polaris.desc",
+  "display": "kordon_precision:polaris_display",
+  "data": "kordon_precision:polaris_data",
+  "type": "sniper",
+  "sort": 64
+}

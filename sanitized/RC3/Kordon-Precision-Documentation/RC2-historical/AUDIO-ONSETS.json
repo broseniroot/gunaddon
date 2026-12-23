@@ -1,0 +1,70 @@
+{
+  "shoot_3p": {
+    "onset_ms": 0.25,
+    "duration": 1.25
+  },
+  "shoot_echo_first": {
+    "onset_ms": 16.76,
+    "duration": 1.12
+  },
+  "shoot_echo_first_2": {
+    "onset_ms": 13.22,
+    "duration": 1.12
+  },
+  "shoot_echo_first_3": {
+    "onset_ms": 16.24,
+    "duration": 1.12
+  },
+  "shoot_echo_first_far": {
+    "onset_ms": 20.59,
+    "duration": 1.12
+  },
+  "shoot_echo_second": {
+    "onset_ms": 17.01,
+    "duration": 1.22
+  },
+  "shoot_echo_second_2": {
+    "onset_ms": 15.46,
+    "duration": 1.22
+  },
+  "shoot_echo_second_3": {
+    "onset_ms": 13.04,
+    "duration": 1.22
+  },
+  "shoot_echo_second_far": {
+    "onset_ms": 0.25,
+    "duration": 1.22
+  },
+  "shoot_eclipse": {
+    "onset_ms": 8.07,
+    "duration": 2.35
+  },
+  "shoot_eclipse_2": {
+    "onset_ms": 8.07,
+    "duration": 2.35
+  },
+  "shoot_eclipse_3": {
+    "onset_ms": 0.32,
+    "duration": 2.35
+  },
+  "shoot_eclipse_far": {
+    "onset_ms": 0.25,
+    "duration": 2.35
+  },
+  "shoot_needle": {
+    "onset_ms": 0.98,
+    "duration": 1.25
+  },
+  "shoot_needle_2": {
+    "onset_ms": 0.98,
+    "duration": 1.25
+  },
+  "shoot_needle_3": {
+    "onset_ms": 0.98,
+    "duration": 1.25
+  },
+  "shoot_needle_far": {
+    "onset_ms": 0.25,
+    "duration": 1.25
+  }
+}

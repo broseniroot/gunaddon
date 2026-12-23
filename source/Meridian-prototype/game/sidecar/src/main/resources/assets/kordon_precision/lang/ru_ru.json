@@ -1,0 +1,8 @@
+{
+  "hud.kordon_precision.sever": "ПРИЦЕЛ",
+  "hud.kordon_precision.hold": "ВДОХ",
+  "hud.kordon_precision.rec": "ОТДЫХ",
+  "hud.kordon_precision.rest": "ОПОРА",
+  "hud.kordon_precision.low": "ЛЁЖА",
+  "hud.kordon_precision.move": "ХОД"
+}

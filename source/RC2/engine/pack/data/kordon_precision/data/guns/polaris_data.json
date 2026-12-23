@@ -1,0 +1,122 @@
+{
+  "ammo": "kordon_precision:k12_standard",
+  "allow_ammo_unload": false,
+  "ammo_amount": 5,
+  "bolt": "open_bolt",
+  "rpm": 48,
+  "bolt_action_time": 1.25,
+  "fire_mode": [
+    "semi"
+  ],
+  "bullet": {
+    "life": 1.65,
+    "bullet_amount": 1,
+    "damage": 17,
+    "speed": 160,
+    "gravity": 0.015,
+    "friction": 0.002,
+    "knockback": 0.09,
+    "pierce": 0,
+    "ignite": false,
+    "extra_damage": {
+      "armor_ignore": 0,
+      "head_shot_multiplier": 1.6,
+      "damage_adjust": [
+        {
+          "distance": "infinite",
+          "damage": 17
+        }
+      ]
+    }
+  },
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 3.15,
+      "tactical": 2
+    },
+    "cooldown": {
+      "empty": 4.1,
+      "tactical": 2.8
+    }
+  },
+  "draw_time": 0.85,
+  "put_away_time": 0.65,
+  "aim_time": 0.45,
+  "sprint_time": 0.45,
+  "weight": 8,
+  "can_slide": false,
+  "movement_speed": {
+    "base": -0.055,
+    "aim": -0.55,
+    "reload": -0.2
+  },
+  "inaccuracy": {
+    "stand": 3,
+    "move": 5,
+    "sneak": 2,
+    "lie": 1,
+    "aim": 0.05
+  },
+  "recoil": {
+    "pitch": [
+      {
+        "time": 0,
+        "value": [
+          1.8,
+          2.3
+        ]
+      },
+      {
+        "time": 0.45,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "yaw": [
+      {
+        "time": 0,
+        "value": [
+          -0.3,
+          0.3
+        ]
+      },
+      {
+        "time": 0.45,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "allow_attachment_types": [
+    "scope"
+  ],
+  "builtin_attachments": {
+    "scope": {
+      "attachments": [
+        "kordon_precision:horizon24",
+        "kordon_precision:horizon24_white",
+        "kordon_precision:horizon24_dark",
+        "kordon_precision:horizon24_rust",
+        "kordon_precision:horizon24_solar",
+        "kordon_precision:horizon24_echo",
+        "kordon_precision:horizon24_echo_white",
+        "kordon_precision:horizon24_echo_dark",
+        "kordon_precision:horizon24_echo_rust",
+        "kordon_precision:horizon24_echo_solar",
+        "kordon_precision:horizon24_eclipse",
+        "kordon_precision:horizon24_eclipse_white",
+        "kordon_precision:horizon24_eclipse_dark",
+        "kordon_precision:horizon24_eclipse_rust",
+        "kordon_precision:horizon24_eclipse_solar"
+      ],
+      "default_attached": "kordon_precision:horizon24",
+      "display_attachment": "kordon_precision:horizon24",
+      "show_icon": true
+    }
+  }
+}

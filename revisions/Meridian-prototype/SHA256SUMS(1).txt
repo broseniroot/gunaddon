@@ -1,0 +1,4 @@
+8a90f7d6abf5dc14ab9ace9666fda34ca994c47409040dcbb53a574e016ca4fd  Kordon-Precision-Client.zip
+52784264620ddec8aaca8bcdabc8871152e7f6046d1538bc5a7d96c27a967ce0  Kordon-Precision-Server.zip
+c3716202f46891ebc078c00130eedfaf17f8c1f28c7c81a41e36740237cfe8f5  Kordon-Precision-Source.zip
+23597651481548cc301f482d6f3efb109bda32683fd51ba264e313100a6ddc7c  Kordon-Precision-Preview.zip

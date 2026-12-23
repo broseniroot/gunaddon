@@ -1,0 +1,27 @@
+[
+  {
+    "case": "protected game balance edit",
+    "flagged_by": [
+      "ALL server gunpack data and registration unchanged",
+      "only model/UV/animation/sound assets allowed to change"
+    ]
+  },
+  {
+    "case": "vanished right hand binding",
+    "flagged_by": [
+      "both native arm channels remain in bolt"
+    ]
+  },
+  {
+    "case": "one arm neutral pivot moves",
+    "flagged_by": [
+      "gun: existing pivot/parent/orientation of integration anchors preserved"
+    ]
+  },
+  {
+    "case": "reloading audio time out of clip",
+    "flagged_by": [
+      "clip time-indexed sound effects link to actual OGG inside clip"
+    ]
+  }
+]

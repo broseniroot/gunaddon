@@ -1,0 +1,100 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:nether_star"
+    },
+    "title": {
+      "text": "7. Затмение",
+      "color": "aqua"
+    },
+    "description": {
+      "text": "Подготовь поздний игровой модуль: звезда Незера, око Эндера, незеритовый лом; и одолей эндермена.",
+      "color": "gray"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "module": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:nether_star"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:ender_eye"
+            ]
+          },
+          {
+            "items": [
+              "minecraft:netherite_scrap"
+            ]
+          }
+        ],
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "kordon_precision:eclipse/first_light": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "trial": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:enderman"
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "tacz:modern_kinetic_gun"
+                  ],
+                  "nbt": "{GunId:\"kordon_precision:polaris\"}"
+                }
+              },
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "kordon_precision:eclipse/first_light": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "module"
+    ],
+    [
+      "trial"
+    ]
+  ],
+  "rewards": {
+    "experience": 40,
+    "function": "kordon_precision:eclipse/eclipse"
+  },
+  "parent": "kordon_precision:eclipse/first_light"
+}

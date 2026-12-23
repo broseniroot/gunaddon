@@ -1,0 +1,64 @@
+{
+  "rendered_frames": 196,
+  "fps": 20,
+  "seconds": 9.8,
+  "source": "Bedrock assets + native keyframes",
+  "sounds": [
+    [
+      1.4825,
+      "mode_selector"
+    ],
+    [
+      1.6059999999999999,
+      "echo_sensor_open"
+    ],
+    [
+      1.879,
+      "scope_cover"
+    ],
+    [
+      2.0675,
+      "bolt_lock"
+    ],
+    [
+      3.715,
+      "mode_selector"
+    ],
+    [
+      3.9619999999999997,
+      "echo_sensor_close"
+    ],
+    [
+      4.508,
+      "eclipse_panel_open"
+    ],
+    [
+      4.885,
+      "eclipse_ready"
+    ],
+    [
+      5.0877,
+      "bipod_deploy"
+    ],
+    [
+      7.2069,
+      "bipod_retract"
+    ],
+    [
+      7.615,
+      "mode_selector"
+    ],
+    [
+      7.862,
+      "eclipse_panel_unlock"
+    ],
+    [
+      8.408,
+      "eclipse_panel_close"
+    ],
+    [
+      8.785,
+      "bolt_lock"
+    ]
+  ]
+}

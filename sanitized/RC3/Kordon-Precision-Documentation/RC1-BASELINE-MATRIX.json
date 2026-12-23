@@ -1,0 +1,482 @@
+{
+  "A01": {
+    "description": "Валидность JSON",
+    "status": "PASS",
+    "evidence": "Final frozen 1758f41d... gunpack: 77 JSON, all valid."
+  },
+  "A02": {
+    "description": "Ресурсные ссылки",
+    "status": "PASS",
+    "evidence": "Exact 190 resources; 0 missing IDs/links."
+  },
+  "A03": {
+    "description": "Регистр путей Linux",
+    "status": "PASS",
+    "evidence": "Case-fold path validation, Linux zip."
+  },
+  "A04": {
+    "description": "Уникальные ID",
+    "status": "PASS",
+    "evidence": "One GunId, two ammo IDs, 15 optic variants accepted by native registry."
+  },
+  "A05": {
+    "description": "Текстуры",
+    "status": "PASS",
+    "evidence": "Exact frozen gunpack 18 PNG decoded."
+  },
+  "A06": {
+    "description": "UV",
+    "status": "PASS",
+    "evidence": "Art stage static UV checks in 25 grouped PASS, native models render; in-game clipping is E16."
+  },
+  "A07": {
+    "description": "Кости",
+    "status": "PASS",
+    "evidence": "162/162 on final art r2, including live display and native hand locators."
+  },
+  "A08": {
+    "description": "Анимационные события",
+    "status": "PARTIAL",
+    "evidence": "67 clips, 45 named states; real LuaJ instrumental context exercised 9 states/event dispatch/ejection; actual graphical animation not tested."
+  },
+  "A09": {
+    "description": "Звуковые файлы",
+    "status": "PASS",
+    "evidence": "94/94 mono 44100Hz OGG decoded, peak below clipping."
+  },
+  "A10": {
+    "description": "Рецепты",
+    "status": "PASS",
+    "evidence": "Four recipes found in real RecipeManager; crafting UI not tested."
+  },
+  "A11": {
+    "description": "Зависимости",
+    "status": "PASS",
+    "evidence": "Real Forge RC2 launches with 99 base mods + add-on."
+  },
+  "A12": {
+    "description": "Локализация",
+    "status": "PARTIAL",
+    "evidence": "Russian text and item definitions included; graphical layout not tested."
+  },
+  "B01": {
+    "description": "Сборка Java17",
+    "status": "PASS",
+    "evidence": "Java17 exact compile, Gradle network build separately not tested."
+  },
+  "B02": {
+    "description": "Forge Dedicated",
+    "status": "PASS",
+    "evidence": "Dedicated Forge Done + loopback listener."
+  },
+  "B03": {
+    "description": "Загрузка TaCZ",
+    "status": "PASS",
+    "evidence": "Native TaCZ 1.2.0-hotfix2 loaded."
+  },
+  "B04": {
+    "description": "Регистрация пака",
+    "status": "PASS",
+    "evidence": "Forge logs 047 gunpack, actual native IDs."
+  },
+  "B05": {
+    "description": "Тестовый мир",
+    "status": "PASS",
+    "evidence": "Native fixture on test world reached Done, clean save."
+  },
+  "B06": {
+    "description": "Копия существующего мира",
+    "status": "PARTIAL",
+    "evidence": "Frozen existing world copy loads and saves; terrain 10002/10002, seed/spawn unchanged. Playerdata omitted."
+  },
+  "B07": {
+    "description": "Повторный запуск",
+    "status": "PASS",
+    "evidence": "Cold reopen on same JAR/game data and first visual freeze Done + clean save; final visual freeze dedicated startup checked separately."
+  },
+  "B08": {
+    "description": "Новые ошибки против базовой версии",
+    "status": "PASS",
+    "evidence": "Baseline and final exact run each have the same 5 ERROR signatures; no novel errors in final."
+  },
+  "C01": {
+    "description": "Получение предмета",
+    "status": "PARTIAL",
+    "evidence": "Native registry/FakePlayer seeded item; full human survival playthrough not tested."
+  },
+  "C02": {
+    "description": "Два типа игровых патронов",
+    "status": "PASS",
+    "evidence": "Real registry both types; rare item transfer from native inventory."
+  },
+  "C03": {
+    "description": "Полный магазин",
+    "status": "PARTIAL",
+    "evidence": "Native game events with accelerated test-clock; no human full-magazine sequence."
+  },
+  "C04": {
+    "description": "Два магазина",
+    "status": "PARTIAL",
+    "evidence": "Native scaled-clock ammo bank and 105 entities; no real-time manual loop."
+  },
+  "C05": {
+    "description": "100 последовательных игровых действий",
+    "status": "PARTIAL",
+    "evidence": "105 native world entities; 100 accelerated test actions, not 100 human shots."
+  },
+  "C06": {
+    "description": "Серии Эхо",
+    "status": "PARTIAL",
+    "evidence": "Native two-event echo and cancellation; real mouse not tested."
+  },
+  "C07": {
+    "description": "Отмена второго действия",
+    "status": "PASS",
+    "evidence": "Native FakePlayer cancelled 2nd echo; debit conserved."
+  },
+  "C08": {
+    "description": "Один оставшийся патрон",
+    "status": "PARTIAL",
+    "evidence": "Pure Java logical checks; native UI/one-round action not confirmed separately."
+  },
+  "C09": {
+    "description": "Подготовка Затмения",
+    "status": "PARTIAL",
+    "evidence": "Native state machine READY test; visual prep not tested."
+  },
+  "C10": {
+    "description": "Отмена подготовки",
+    "status": "PASS",
+    "evidence": "Native state cancel no debit."
+  },
+  "C11": {
+    "description": "Действие после готовности",
+    "status": "PASS",
+    "evidence": "Native state READY then one real game entity."
+  },
+  "C12": {
+    "description": "Нет патронов",
+    "status": "PARTIAL",
+    "evidence": "Unit-level no ammo behavior; exact real UI not confirmed."
+  },
+  "C13": {
+    "description": "Полная перезарядка",
+    "status": "PARTIAL",
+    "evidence": "Native inventory refill and state machine; no visual empty reload."
+  },
+  "C14": {
+    "description": "Частичная",
+    "status": "PARTIAL",
+    "evidence": "Pure state and native bank tests; animation not confirmed."
+  },
+  "C15": {
+    "description": "Прерывание",
+    "status": "PARTIAL",
+    "evidence": "Unit state cancel/replay tests, no human interrupt."
+  },
+  "C16": {
+    "description": "Смена режима без патронов",
+    "status": "PARTIAL",
+    "evidence": "Unit-level mode switch; exact empty fixture not separately confirmed."
+  },
+  "C17": {
+    "description": "Смена с остатком",
+    "status": "PARTIAL",
+    "evidence": "Native same-item mode switch with reserve."
+  },
+  "C18": {
+    "description": "Сохранение патронов",
+    "status": "PASS",
+    "evidence": "Both banks retained by native NBT/transition tests."
+  },
+  "C19": {
+    "description": "Перегрев",
+    "status": "PARTIAL",
+    "evidence": "Pure Java heat/overheat, dedicated idle tests; real-time human firing untested."
+  },
+  "C20": {
+    "description": "Охлаждение",
+    "status": "PARTIAL",
+    "evidence": "Pure Java cooling; in-world timed visual not tested."
+  },
+  "C21": {
+    "description": "Все кратности",
+    "status": "PARTIAL",
+    "evidence": "15 optics registered and native anchor resolved; all zooms in graphical client not tested."
+  },
+  "C22": {
+    "description": "Дальномер",
+    "status": "PARTIAL",
+    "evidence": "Code + studio UI only; actual range display untested."
+  },
+  "C23": {
+    "description": "Сошки",
+    "status": "PARTIAL",
+    "evidence": "Art rig and client/server state exist; actual support placement untested."
+  },
+  "C24": {
+    "description": "Дыхание",
+    "status": "PARTIAL",
+    "evidence": "Contextual existing-key logic, real client integration untested."
+  },
+  "C25": {
+    "description": "Игровые материалы",
+    "status": "PARTIAL",
+    "evidence": "Native actual living-entity HP changed through approved Minecraft glass; no changes to block itself; materials beyond tested glass/chest not fully checked."
+  },
+  "C26": {
+    "description": "Защищённые блоки",
+    "status": "PASS",
+    "evidence": "Unverified permission rejected, chest blocked/preserved, destination denied had unchanged HP."
+  },
+  "C27": {
+    "description": "Незагруженные чанки",
+    "status": "PASS",
+    "evidence": "Native test for unloaded neighbour: projectile stopped, chunk not loaded."
+  },
+  "C28": {
+    "description": "Броня",
+    "status": "PASS",
+    "evidence": "Native run: actual in-game diamond chestplate reduces health decrement 17.0→15.912003; user/client armor visuals untested."
+  },
+  "C29": {
+    "description": "Боссы",
+    "status": "PARTIAL",
+    "evidence": "Actual TaCZ damage event cap 32 validated; no actual boss fight."
+  },
+  "C30": {
+    "description": "Техника",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "C31": {
+    "description": "5 скинов",
+    "status": "PASS",
+    "evidence": "Native five skin states preserve UUID/ammo; visual appearance separately E08."
+  },
+  "C32": {
+    "description": "Статистика",
+    "status": "PASS",
+    "evidence": "Native NBT roundtrip identity/ammo/mode/stats."
+  },
+  "C33": {
+    "description": "Смерть/возрождение",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "C34": {
+    "description": "Поднятие/выбрасывание",
+    "status": "PARTIAL",
+    "evidence": "Native serialization/identity preserves item state; drop pickup not fully exercised."
+  },
+  "C35": {
+    "description": "Сундук/рюкзак",
+    "status": "PARTIAL",
+    "evidence": "Actual chest transfer and persistent NBT read across cold restart 3/3; backpack not tested."
+  },
+  "C36": {
+    "description": "Передача игроку",
+    "status": "PARTIAL",
+    "evidence": "NBT stable through clone/deserialize, no actual two users."
+  },
+  "D01": {
+    "description": "Реальное подключение клиента",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "D02": {
+    "description": "Другие игроки видят модель",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "D03": {
+    "description": "Синхронизация режимов",
+    "status": "PARTIAL",
+    "evidence": "Native NBT state; no connected graphics/multiplayer."
+  },
+  "D04": {
+    "description": "Магазины",
+    "status": "PARTIAL",
+    "evidence": "Native ammo state; no human client packet delay."
+  },
+  "D05": {
+    "description": "Звук",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "D06": {
+    "description": "VFX",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "D07": {
+    "description": "Проверка сервером",
+    "status": "PASS",
+    "evidence": "Native game entity hitbox selected exactly test mob; 17 actual HP, approved through glass 50; real PvP/multiplayer not tested."
+  },
+  "D08": {
+    "description": "Повторный вход",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "D09": {
+    "description": "200мс",
+    "status": "PARTIAL",
+    "evidence": "Real TCP loopback RTT 200ms, logic/no duplicate, not actual Forge client."
+  },
+  "D10": {
+    "description": "350мс",
+    "status": "PARTIAL",
+    "evidence": "Real TCP loopback RTT 350ms, logic/no duplicate, not actual Forge client."
+  },
+  "D11": {
+    "description": "Нестабильная сеть",
+    "status": "PARTIAL",
+    "evidence": "Real TCP loopback 800ms profile; not actual Forge packets or loss."
+  },
+  "D12": {
+    "description": "Несколько экземпляров",
+    "status": "PARTIAL",
+    "evidence": "Logical multiple states only; human simultaneous usage untested."
+  },
+  "D13": {
+    "description": "Отсутствие дюпов",
+    "status": "PARTIAL",
+    "evidence": "Replay/duplicate event rejected on native single-player fake fixture; multi-user not proven."
+  },
+  "D14": {
+    "description": "Перезапуск",
+    "status": "PARTIAL",
+    "evidence": "Native chest/persistent item across restart 3/3; not human multiplayer."
+  },
+  "E01": {
+    "description": "Первое лицо",
+    "status": "PARTIAL",
+    "evidence": "Actual rig preview with stylized studio sleeves, no real graphical client."
+  },
+  "E02": {
+    "description": "Третье лицо",
+    "status": "PARTIAL",
+    "evidence": "Actual full/LOD model, no real third-person screenshot."
+  },
+  "E03": {
+    "description": "Инвентарь",
+    "status": "PARTIAL",
+    "evidence": "Actual model-rendered icon, no game GUI."
+  },
+  "E04": {
+    "description": "На земле",
+    "status": "PARTIAL",
+    "evidence": "Native ground locator resolved, no game screenshot."
+  },
+  "E05": {
+    "description": "Другие игроки",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "E06": {
+    "description": "3 режима",
+    "status": "PARTIAL",
+    "evidence": "Three actual geometry variants rendered, no runtime client."
+  },
+  "E07": {
+    "description": "Трансформации",
+    "status": "PARTIAL",
+    "evidence": "Actual animated sampled poses, no runtime client."
+  },
+  "E08": {
+    "description": "5 скинов",
+    "status": "PARTIAL",
+    "evidence": "Five rendered actual textures; Chrome viewer 15 unique canvases / 30 combinations, not actual Minecraft."
+  },
+  "E09": {
+    "description": "Все анимации",
+    "status": "PARTIAL",
+    "evidence": "Actual keyed poses and 67 clips; not fully exercised in game."
+  },
+  "E10": {
+    "description": "FOV",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "E11": {
+    "description": "Разрешение",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "E12": {
+    "description": "GUI Scale",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "E13": {
+    "description": "День",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "E14": {
+    "description": "Ночь",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "E15": {
+    "description": "Без шейдеров",
+    "status": "PARTIAL",
+    "evidence": "Software rendered actual mesh without shaders; real MC not run."
+  },
+  "E16": {
+    "description": "Пересечения рук",
+    "status": "PARTIAL",
+    "evidence": "Hand locators resolved, sampled poses inspected and corrected, exact collision in game not tested."
+  },
+  "F01": {
+    "description": "FPS без аддона",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "F02": {
+    "description": "FPS штатная TaCZ",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "F03": {
+    "description": "FPS 047",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "F04": {
+    "description": "Макс кратность",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "F05": {
+    "description": "FPS с эффектами",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "F06": {
+    "description": "MSPT",
+    "status": "PARTIAL",
+    "evidence": "Early integrated frozen world 21.404 MSPT; baseline 27.186, 0 players, mismatched machine load."
+  },
+  "F07": {
+    "description": "TPS",
+    "status": "PARTIAL",
+    "evidence": "20 TPS in actual QA server at idle, not loaded multiplayer."
+  },
+  "F08": {
+    "description": "Память",
+    "status": "PARTIAL",
+    "evidence": "Memory observed at environment level only, no controlled per-process comparison."
+  },
+  "F09": {
+    "description": "Несколько игроков",
+    "status": "NOT TESTED",
+    "evidence": ""
+  },
+  "F10": {
+    "description": "Долгосрочные визуальные объекты",
+    "status": "NOT TESTED",
+    "evidence": ""
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "frames": 338,
+  "fps": 24,
+  "seconds": 14.083333333333334,
+  "image_wh": [
+    1000,
+    480
+  ],
+  "actual_decoded_frames_tested": [
+    12,
+    39,
+    73,
+    116,
+    161,
+    184,
+    218,
+    246,
+    284,
+    303,
+    327
+  ],
+  "mean_rgb_errors": [
+    1.69794,
+    1.74768,
+    1.71093,
+    1.81569,
+    1.66123,
+    1.84296,
+    1.78262,
+    1.76851,
+    1.7447,
+    1.71127,
+    1.71321
+  ],
+  "decoded_mix_sample_correlation": 0.994832,
+  "decoded_peak_dbfs": -6.227,
+  "events": 16,
+  "distinct_recorded_sources": 14,
+  "audio": "recorded Foley (CC0), no voice and no synthesis",
+  "live_game_capture": false,
+  "sha256": "814f62a6c042d0ffd61e909e070a2c41a9c0a9f892dfb5d326ca3b7468951497"
+}

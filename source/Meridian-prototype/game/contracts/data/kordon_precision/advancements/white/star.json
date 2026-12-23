@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "title": {
+      "text": "5. Полярная звезда",
+      "color": "aqua"
+    },
+    "description": {
+      "text": "На верстаке TaCZ потрать талон, незеритовый слиток, 4 алмаза и 12 осколков аметиста на «Полярис».",
+      "color": "gray"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "serial": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tacz:modern_kinetic_gun"
+            ],
+            "nbt": "{GunId:\"kordon_precision:polaris\"}"
+          }
+        ],
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "kordon_precision:white/shift": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "serial"
+    ]
+  ],
+  "rewards": {
+    "experience": 24,
+    "function": "kordon_precision:journal/star"
+  },
+  "parent": "kordon_precision:white/shift"
+}

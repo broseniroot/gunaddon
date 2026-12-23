@@ -1,0 +1,5 @@
+3073494f9eff7dee35ed72fdeeb8fbace56017b96c800a2c96cb3bc380a711a1  Kordon-Precision-Art9-Client-Patch.zip
+5392907beb2cef5019898263d53b21a43843751e4538f80747ad692f41aba27c  Polaris-Art9-Comparison.jpg
+280a0e08dcf4e8c3487d401d9cb39f95be6fb54547fc9eebc310bfa400739c51  Polaris-Art9-Design-Source.zip
+f2bfb895d3a10185b10b02591c589b3d12ab50c75bc4cc24cbfe3fb9fdcc2c84  Polaris-Art9-Glass.html
+812c2f8217ed9d4d9b0b3884873de2a8814cca001614a12c96746aae77b2434b  Polaris-Art9-Needle.jpg

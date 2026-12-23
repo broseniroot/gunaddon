@@ -1,0 +1,16 @@
+PASS late native machine cannot silently consume a first draw
+PASS exact first draw surviving until frame, once, no double Foley
+PASS old model keeps its transition during NBT/render race
+PASS new model drops transition exactly once
+PASS no double deployment on folded model
+PASS deployment queued for actual supported mesh
+PASS prepare/cancel before a draw frame shows neither stale action
+PASS hidden delayed reload cancelled without phantom motion
+PASS old shot never repeats when returning to view
+PASS not delivered to same skin on another UUID or session
+PASS old queue discarded on item handover
+PASS already baked mesh never receives its old transform
+PASS rapid local zoom reversals converge to final presentation
+PASS paused/occluded frame has bounded allocation
+PASS non-visual information never creates an animation runner
+COMPLETE 15 presentation-delivery tests; no renderer emulation credited as gameplay.

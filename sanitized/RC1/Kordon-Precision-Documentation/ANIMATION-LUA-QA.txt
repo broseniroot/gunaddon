@@ -1,0 +1,1 @@
+PASS real LuaJ/installed base: 9 states, own event dispatch, bolt timer, 3 ejections, cancel, recovery, cooling, unrelated input ignored. Instrumented presentation context only.

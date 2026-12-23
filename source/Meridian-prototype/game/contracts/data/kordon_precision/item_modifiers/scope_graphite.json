@@ -1,0 +1,4 @@
+{
+  "function": "minecraft:set_nbt",
+  "tag": "{AttachmentSCOPE:{tag:{AttachmentId:\"kordon_precision:sever24\"}}}"
+}

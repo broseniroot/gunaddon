@@ -1,0 +1,272 @@
+[
+  {
+    "mode": "needle",
+    "samples": [
+      {
+        "offset": [
+          0,
+          0
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          198.0,
+          447.0
+        ],
+        "rgba": [
+          255,
+          171,
+          43,
+          255
+        ]
+      },
+      {
+        "offset": [
+          0.18,
+          0
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          202.13,
+          447.0
+        ],
+        "rgba": [
+          228,
+          147,
+          37,
+          255
+        ]
+      },
+      {
+        "offset": [
+          -0.18,
+          0
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          193.87,
+          447.0
+        ],
+        "rgba": [
+          255,
+          164,
+          41,
+          255
+        ]
+      },
+      {
+        "offset": [
+          0,
+          0.18
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          198.0,
+          442.98
+        ],
+        "rgba": [
+          245,
+          158,
+          39,
+          255
+        ]
+      },
+      {
+        "offset": [
+          0,
+          -0.18
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          198.0,
+          451.02
+        ],
+        "rgba": [
+          236,
+          152,
+          38,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "echo",
+    "samples": [
+      {
+        "offset": [
+          0,
+          0
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          198.0,
+          447.0
+        ],
+        "rgba": [
+          255,
+          171,
+          43,
+          255
+        ]
+      },
+      {
+        "offset": [
+          0.18,
+          0
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          202.13,
+          447.0
+        ],
+        "rgba": [
+          228,
+          147,
+          37,
+          255
+        ]
+      },
+      {
+        "offset": [
+          -0.18,
+          0
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          193.87,
+          447.0
+        ],
+        "rgba": [
+          255,
+          164,
+          41,
+          255
+        ]
+      },
+      {
+        "offset": [
+          0,
+          0.18
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          198.0,
+          442.98
+        ],
+        "rgba": [
+          245,
+          158,
+          39,
+          255
+        ]
+      },
+      {
+        "offset": [
+          0,
+          -0.18
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          198.0,
+          451.02
+        ],
+        "rgba": [
+          236,
+          152,
+          38,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "eclipse",
+    "samples": [
+      {
+        "offset": [
+          0,
+          0
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          198.0,
+          447.0
+        ],
+        "rgba": [
+          255,
+          171,
+          43,
+          255
+        ]
+      },
+      {
+        "offset": [
+          0.18,
+          0
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          202.13,
+          447.0
+        ],
+        "rgba": [
+          228,
+          147,
+          37,
+          255
+        ]
+      },
+      {
+        "offset": [
+          -0.18,
+          0
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          193.87,
+          447.0
+        ],
+        "rgba": [
+          255,
+          164,
+          41,
+          255
+        ]
+      },
+      {
+        "offset": [
+          0,
+          0.18
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          198.0,
+          442.98
+        ],
+        "rgba": [
+          245,
+          158,
+          39,
+          255
+        ]
+      },
+      {
+        "offset": [
+          0,
+          -0.18
+        ],
+        "first_surface": "scope_eyepiece",
+        "uv": [
+          198.0,
+          451.02
+        ],
+        "rgba": [
+          236,
+          152,
+          38,
+          255
+        ]
+      }
+    ]
+  }
+]

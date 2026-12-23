@@ -1,0 +1,141 @@
+{
+  "baseline": "Art4",
+  "baseline_client_sha256": "b402d8bb9a44995574732c8a32d7090c6c406d87507a64d8b852fd2b2c914d9b",
+  "native_pack_files": 211,
+  "updated_paths": {
+    "assets/kordon_precision/textures/attachment/slot/horizon24.png": {
+      "before": "1fcbab64411a6e608b5b650b9a4fdecf30ed4a29de14b5e0d68f1991a9f34197",
+      "after": "893c2f5844439859025c2d0fad20f4d6837471dd5e7c0b5ecb82d6a5ec02198e"
+    },
+    "assets/kordon_precision/textures/attachment/uv/horizon24_solar.png": {
+      "before": "f687449a986b40a5c2f8f2c5b952b37873f23cd891f5987e7ed27f28942c99f2",
+      "after": "07e212e23969b8e98762aad4787f76d43593ee2c608817044f31c10de61542b0"
+    },
+    "assets/kordon_precision/textures/attachment/uv/horizon24_dark.png": {
+      "before": "9a4ad09035adccb2050b49c0dbce574064933076bc179728184ade8419a88495",
+      "after": "bbfab93a9dd037b448e15e97d9b90fb1adc71afff2b93aa14ac845d9a3f30c84"
+    },
+    "assets/kordon_precision/textures/attachment/uv/horizon24_white.png": {
+      "before": "6fe653f4d231979270b73cbd534981b40fe59b5a7d2de9bb606620e2772262c8",
+      "after": "8e8269394fab1146119f3fe99614c2d08f0c0c6847993db115785c397fb6fe21"
+    },
+    "assets/kordon_precision/textures/attachment/uv/horizon24_rust.png": {
+      "before": "b023cb886ada9ac18d0201ece82bdec899a55f93f66a2ed173721317be1681cb",
+      "after": "1971375a4d20e6cc2f79c86f4fe66393fa0fcbddfd7bf2c6cf4adb4753db6ef8"
+    },
+    "assets/kordon_precision/textures/attachment/uv/horizon24.png": {
+      "before": "26c5688974f7eb991f3bc5a83cde120bfacf4f3e23564e21be6dfb3fe71733ad",
+      "after": "0a03291ff46a072720110a7255cee2e814e74fa52a96e436b136b88b4948b756"
+    },
+    "assets/kordon_precision/textures/gun/hud/polaris.png": {
+      "before": "0804c013bbefdf78dfcfe78bb5264b43f512fec005659935a25b436730ea9076",
+      "after": "5712105c95fa13a8c73fadf0db335f9e6466b3b0ef8ea787d495860fc553d424"
+    },
+    "assets/kordon_precision/textures/gun/slot/polaris.png": {
+      "before": "52e8d033b3c9bd734a24539eb3db1eb240e3fd77e90c03af9d34bf9f5c01472b",
+      "after": "9560c3cd9f98dbd040ba1773af10827792429b81c1551117795eaa3cb706e46c"
+    },
+    "assets/kordon_precision/textures/gun/uv/polaris_solar.png": {
+      "before": "f687449a986b40a5c2f8f2c5b952b37873f23cd891f5987e7ed27f28942c99f2",
+      "after": "07e212e23969b8e98762aad4787f76d43593ee2c608817044f31c10de61542b0"
+    },
+    "assets/kordon_precision/textures/gun/uv/polaris_dark.png": {
+      "before": "9a4ad09035adccb2050b49c0dbce574064933076bc179728184ade8419a88495",
+      "after": "bbfab93a9dd037b448e15e97d9b90fb1adc71afff2b93aa14ac845d9a3f30c84"
+    },
+    "assets/kordon_precision/textures/gun/uv/polaris_rust.png": {
+      "before": "b023cb886ada9ac18d0201ece82bdec899a55f93f66a2ed173721317be1681cb",
+      "after": "1971375a4d20e6cc2f79c86f4fe66393fa0fcbddfd7bf2c6cf4adb4753db6ef8"
+    },
+    "assets/kordon_precision/textures/gun/uv/polaris_white.png": {
+      "before": "6fe653f4d231979270b73cbd534981b40fe59b5a7d2de9bb606620e2772262c8",
+      "after": "8e8269394fab1146119f3fe99614c2d08f0c0c6847993db115785c397fb6fe21"
+    },
+    "assets/kordon_precision/textures/gun/uv/polaris.png": {
+      "before": "26c5688974f7eb991f3bc5a83cde120bfacf4f3e23564e21be6dfb3fe71733ad",
+      "after": "0a03291ff46a072720110a7255cee2e814e74fa52a96e436b136b88b4948b756"
+    },
+    "assets/kordon_precision/geo_models/attachment/horizon24_eclipse_geo.json": {
+      "before": "5ab5ff349efab81ca62a191ff1116c651354c7dc33f4a1718b22c5c44b048e74",
+      "after": "c9810133a08285cbbd8f48eb79c96a15ebe962937c4a043c4ac053f1be0db6cc"
+    },
+    "assets/kordon_precision/geo_models/attachment/horizon24_geo.json": {
+      "before": "5ab5ff349efab81ca62a191ff1116c651354c7dc33f4a1718b22c5c44b048e74",
+      "after": "c9810133a08285cbbd8f48eb79c96a15ebe962937c4a043c4ac053f1be0db6cc"
+    },
+    "assets/kordon_precision/geo_models/attachment/horizon24_echo_geo.json": {
+      "before": "5ab5ff349efab81ca62a191ff1116c651354c7dc33f4a1718b22c5c44b048e74",
+      "after": "c9810133a08285cbbd8f48eb79c96a15ebe962937c4a043c4ac053f1be0db6cc"
+    },
+    "assets/kordon_precision/geo_models/gun/polaris_geo.json": {
+      "before": "7d7de6c2a797fa712c53e1954ef3dbdb182675d6914b1d6cccb57842fbee81c4",
+      "after": "1b304659c6711b0f169f789e8e89700cebf0324ea3adb9588de665469968d366"
+    },
+    "assets/kordon_precision/geo_models/gun/polaris_echo_supported_geo.json": {
+      "before": "3a95fdb5ff97a18138bfe6edf1db6acfcc939784ed08908cbad31ce16bf1cefe",
+      "after": "51661b08724e68ff4879756c8a8424127660e2027e44f75388993f4c2aa9cd65"
+    },
+    "assets/kordon_precision/geo_models/gun/polaris_supported_geo.json": {
+      "before": "df38423ffa6ae22212ad92b88d08a6f625bfeffd34fc339d020bc12b01a60bfb",
+      "after": "4c037e5e51ce4a3350e5fa4a81116b11e40864fd8872d88c2a713d91f7c65037"
+    },
+    "assets/kordon_precision/geo_models/gun/polaris_eclipse_geo.json": {
+      "before": "5f0068a4d144f913a80b74a748840fb7d741e9d9904f60a7579fd88916cc6618",
+      "after": "79bbf2cd4c633a51500f8ca55e9a89c297f59efc5d99388f9a73e3ce65408b33"
+    },
+    "assets/kordon_precision/geo_models/gun/polaris_eclipse_supported_geo.json": {
+      "before": "00fdd934f4944d6323e551b9e9b154f90a425afd9e12fa04836d59d233a08f0f",
+      "after": "c531144b6609609dc7078b0bf9f138f815d7326aa3edd5f241dc859be344d744"
+    },
+    "assets/kordon_precision/geo_models/gun/polaris_echo_geo.json": {
+      "before": "292839b874dd18317bbdaf07a0648591b5208573069287f65bf8447d81acac45",
+      "after": "6185a783cd5e330428dba4712e56f0106b147174c776b590c5faf7e8fee85f9e"
+    },
+    "assets/kordon_precision/geo_models/attachment/lod/horizon24_echo.json": {
+      "before": "61f4bf0183e6770746b6c796fece26e6b952d6081fd7207c5108f18fe11a2f91",
+      "after": "24ef9fd62faffb662042bcf2e33f210164c35ac6c319886174143a259c4cebb4"
+    },
+    "assets/kordon_precision/geo_models/attachment/lod/horizon24_eclipse.json": {
+      "before": "61f4bf0183e6770746b6c796fece26e6b952d6081fd7207c5108f18fe11a2f91",
+      "after": "24ef9fd62faffb662042bcf2e33f210164c35ac6c319886174143a259c4cebb4"
+    },
+    "assets/kordon_precision/geo_models/attachment/lod/horizon24.json": {
+      "before": "61f4bf0183e6770746b6c796fece26e6b952d6081fd7207c5108f18fe11a2f91",
+      "after": "24ef9fd62faffb662042bcf2e33f210164c35ac6c319886174143a259c4cebb4"
+    },
+    "assets/kordon_precision/geo_models/gun/lod/polaris_eclipse.json": {
+      "before": "4eff666314ad4fdeda377a189f434025275ce953ca5847fd6a04e6045ea9ea30",
+      "after": "f38b2a1426f1b2e6af76dd1ccaa0461d9b0d6d649f83432884f8daaef4f876b5"
+    },
+    "assets/kordon_precision/geo_models/gun/lod/polaris_echo_supported.json": {
+      "before": "e55197cc2d17ecd6a62f55fcfe5e8f92576b027abb9672f57d68938483c03c7e",
+      "after": "7a34de9146d9137e23c1f33724df0d41f499d62b5a0adc9dcc5c1a07b895271b"
+    },
+    "assets/kordon_precision/geo_models/gun/lod/polaris_supported.json": {
+      "before": "708140b9dc46bb925af7c64838dc244884346cf17ce06798b05d1ebbde684a81",
+      "after": "167ff9a0caba70e3987e683198e40d253fcb1e05f95ffc6730a2e9e51e80d482"
+    },
+    "assets/kordon_precision/geo_models/gun/lod/polaris_eclipse_supported.json": {
+      "before": "193c736655198ff11377a5a281d2ccb086efdcb078875aa21f343fcbf6717265",
+      "after": "360d08252a03285667a1af83ba18002dd4d4cb48e128e6fe43279fe9f3b87464"
+    },
+    "assets/kordon_precision/geo_models/gun/lod/polaris_echo.json": {
+      "before": "ad851cffda3c65ae927e41e2bae2273709e670a04cfb2fd171dbf5230ac40905",
+      "after": "e452812efad304f6c122c57cf0701a6a823116856c05875fbd2fb1d1dcdca66c"
+    },
+    "assets/kordon_precision/geo_models/gun/lod/polaris.json": {
+      "before": "7021b799b2e42105817f261ea9fbaa6d291aed2d36dc87b8e2c194beceaf8504",
+      "after": "a921555535797733b00dfb16872d9095c37873227dcfbdc1a485227462a43c84"
+    }
+  },
+  "native_art5_sha256": "f66f036fbd21077e496806436aa770f46cfc59656577c8de773d69ab49373bc3",
+  "installer_steps": [
+    "old_apply",
+    "art5_preflight",
+    "art5_apply",
+    "art5_repeat",
+    "rollback_Art4",
+    "verify_3_original_payloads_and_options_marker"
+  ],
+  "jar_quests_gameplay_audio_animation_byte_identical": true
+}

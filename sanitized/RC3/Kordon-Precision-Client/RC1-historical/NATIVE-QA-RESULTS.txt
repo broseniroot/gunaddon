@@ -1,0 +1,77 @@
+PASS registry single gun
+PASS registry K12 Standard
+PASS registry K12 Eclipse
+PASS registry scope
+PASS registry scope _white
+PASS registry scope _dark
+PASS registry scope _rust
+PASS registry scope _solar
+PASS registry scope _echo
+PASS registry scope _echo_white
+PASS registry scope _echo_dark
+PASS registry scope _echo_rust
+PASS registry scope _echo_solar
+PASS registry scope _eclipse
+PASS registry scope _eclipse_white
+PASS registry scope _eclipse_dark
+PASS registry scope _eclipse_rust
+PASS registry scope _eclipse_solar
+PASS native lock
+PASS native attached horizon24
+PASS QA creature inserted into Forge level before shot
+PASS native attachment cache
+PASS invalid old session rejected
+PASS runtime live input PRESS
+PASS single joined native TaCZ projectile
+PASS repeat sequence ignored
+PASS 100 additional real TaCZ world entities on scoped unit-time input
+PASS reserve decremented
+PASS Echo selected on same registry item
+PASS release prevents second and keeps round
+PASS Echo confirmed two real projectile spawns
+PASS Eclipse separate bank
+PASS rare transfer from native player inventory
+PASS early Eclipse cancel no debit
+PASS Eclipse READY
+PASS forced cancel no discharge
+PASS Eclipse committed with 1 real entity
+PASS NBT native roundtrip identity/ammo/mode/stats
+PASS skin 0 stable item UUID and ammo
+PASS skin 1 stable item UUID and ammo
+PASS skin 2 stable item UUID and ammo
+PASS skin 3 stable item UUID and ammo
+PASS skin 4 stable item UUID and ammo
+PASS default unverified permission closes Minecraft glass
+PASS explicit approved glass crossing, Minecraft HP budget 50
+PASS Needle cannot cross glass
+PASS chest remains intact and blocks even with approval
+PASS parsed chapter function last_transmission
+PASS parsed chapter function object17
+PASS parsed chapter function convoy
+PASS parsed chapter function foreign_territory
+PASS parsed chapter function meridian
+PASS parsed chapter function first_light
+PASS parsed chapter function eclipse
+PASS parsed chapter function polar_star
+PASS registered native recipe gun/polaris
+PASS registered native recipe ammo/k12_standard
+PASS registered native recipe ammo/k12_eclipse
+PASS registered native recipe attachment/horizon24
+PASS executed reward first_light tag echo
+PASS executed reward eclipse tag eclipse
+PASS executed reward polar_star tag solar
+PASS actual active entity section
+METRIC native_unarmored_cow_needle_hp=17.0
+PASS genuine living-entity health changed through native TaCZ
+PASS visibility blocked: victim in unverified protected destination remains unharmed
+METRIC native_unarmored_cow_eclipse_after_glass_hp=50.0
+PASS Eclipse hit through approved glass on approved destination, no block mutation
+PASS native PvP cap after crossed block: 14, no multiplier
+PASS native direct PvP cap 24 before armor
+PASS native boss event cap 32 before armor, unspawned test boss
+PASS actual diamond chest slot grants vanilla armor on fixture
+METRIC native_cow_diamond_chest_needle_hp=15.912003 vanilla_armor=8
+PASS real diamond chest armor reduces native damage relative to identical unarmored mob
+PASS unloaded boundary stops projectile without loading neighbour
+PASS actual chest contains transferred single item
+COMPLETE assertions=73 native_projectiles=105 rendered_client=false simulated_elapsed_batch=true

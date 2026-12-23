@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"dev.kordon.p047.mix","compatibilityLevel":"JAVA_17","client":["ShootInput","InspectInput","ReloadInput","SelectInput","AimInput"],"injectors":{"defaultRequire":1}}

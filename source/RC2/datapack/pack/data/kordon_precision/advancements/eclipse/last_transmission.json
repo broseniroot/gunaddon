@@ -1,0 +1,107 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:spyglass"
+    },
+    "title": {
+      "text": "1. Последняя передача",
+      "color": "aqua"
+    },
+    "description": {
+      "text": "Осмотри пост Кордона или аванпост через подзорную трубу; на старой карте — точка Y≥128 с компасом во второй руке.",
+      "color": "gray"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/deepslate_tiles.png"
+  },
+  "criteria": {
+    "post": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:spyglass"
+          ]
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "kordon13:post"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "outpost": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:spyglass"
+          ]
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "minecraft:pillager_outpost"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ridge": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:spyglass"
+          ]
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "position": {
+                  "y": {
+                    "min": 128
+                  }
+                }
+              },
+              "equipment": {
+                "offhand": {
+                  "items": [
+                    "minecraft:compass"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "post",
+      "outpost",
+      "ridge"
+    ]
+  ],
+  "rewards": {
+    "experience": 8,
+    "function": "kordon_precision:eclipse/last_transmission"
+  }
+}

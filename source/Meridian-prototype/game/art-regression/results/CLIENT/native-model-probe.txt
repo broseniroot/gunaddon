@@ -1,0 +1,49 @@
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo root
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo iron_view
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo idle_view
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo thirdperson_hand
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo fixed
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo ground
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo muzzle_flash
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo scope_pos
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo righthand
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo righthand_pos
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo lefthand
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo lefthand_pos
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo constraint
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo camera
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo native hand drawing enabled
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo left hand locator attached to animated bone
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo native left player-skin renderer
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo right hand locator attached to animated bone
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/polaris_geo native right player-skin renderer
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris root
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris iron_view
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris idle_view
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris thirdperson_hand
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris fixed
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris ground
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris muzzle_flash
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris scope_pos
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris righthand
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris righthand_pos
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris lefthand
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris lefthand_pos
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris constraint
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris camera
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris native hand drawing enabled
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris left hand locator attached to animated bone
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris native left player-skin renderer
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris right hand locator attached to animated bone
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved gun/lod/polaris native right player-skin renderer
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/sever24_geo division
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/sever24_geo ocular_scope
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/sever24_geo scope_view
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/sever24_geo rangefinder_text_show_pos
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/sever24_geo rendered view number 1
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/lod/sever24 division
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/lod/sever24 ocular_scope
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/lod/sever24 scope_view
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/lod/sever24 rangefinder_text_show_pos
+[11:47:45] [main/INFO]: [STDOUT]: PASS native resolved attachment/lod/sever24 rendered view number 1
+

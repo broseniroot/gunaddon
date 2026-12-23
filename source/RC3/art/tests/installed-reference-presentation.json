@@ -1,0 +1,345 @@
+{
+  "installed_jar": "tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+  "example_resource": "assets/tacz/custom/tacz_default_gun/assets/tacz/animations/m700.animation.json",
+  "comparison": {
+    "draw": {
+      "installed_TaCZ": {
+        "seconds": 0.85,
+        "moving_channels": {
+          "root": [
+            "position",
+            "rotation"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "camera": [
+            "rotation"
+          ]
+        }
+      },
+      "047_RC2": {
+        "seconds": 0.85,
+        "moving_channels": {
+          "root": [
+            "position",
+            "rotation"
+          ]
+        }
+      },
+      "047_RC3": {
+        "seconds": 0.85,
+        "moving_channels": {
+          "righthand": [
+            "position",
+            "rotation"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "root": [
+            "position",
+            "rotation"
+          ],
+          "camera": [
+            "rotation"
+          ]
+        }
+      }
+    },
+    "put_away": {
+      "installed_TaCZ": {
+        "seconds": 0.4333,
+        "moving_channels": {
+          "root": [
+            "position",
+            "rotation"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "camera": [
+            "rotation"
+          ]
+        }
+      },
+      "047_RC2": {
+        "seconds": 0.65,
+        "moving_channels": {
+          "root": [
+            "position",
+            "rotation"
+          ]
+        }
+      },
+      "047_RC3": {
+        "seconds": 0.65,
+        "moving_channels": {
+          "righthand": [
+            "position",
+            "rotation"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "root": [
+            "position",
+            "rotation"
+          ]
+        }
+      }
+    },
+    "inspect": {
+      "installed_TaCZ": {
+        "seconds": 5.65,
+        "moving_channels": {
+          "root": [
+            "position",
+            "rotation"
+          ],
+          "bullet_and_bolt": [
+            "position",
+            "rotation"
+          ],
+          "righthand": [
+            "position",
+            "rotation"
+          ],
+          "mag_and_lefthand": [
+            "position",
+            "rotation"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "camera": [
+            "rotation"
+          ]
+        }
+      },
+      "047_RC2": {
+        "seconds": 6,
+        "moving_channels": {
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "root": [
+            "position",
+            "rotation"
+          ]
+        }
+      },
+      "047_RC3": {
+        "seconds": 6,
+        "moving_channels": {
+          "righthand": [
+            "position",
+            "rotation"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "root": [
+            "position",
+            "rotation"
+          ],
+          "camera": [
+            "rotation"
+          ]
+        }
+      }
+    },
+    "reload_tactical": {
+      "installed_TaCZ": {
+        "seconds": 2.6,
+        "moving_channels": {
+          "root": [
+            "position",
+            "rotation"
+          ],
+          "mag_and_lefthand": [
+            "position",
+            "rotation"
+          ],
+          "bullet5": [
+            "scale"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "camera": [
+            "rotation"
+          ]
+        }
+      },
+      "047_RC2": {
+        "seconds": 2.8,
+        "moving_channels": {
+          "righthand": [
+            "position"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "magazine": [
+            "position",
+            "rotation"
+          ],
+          "gun_body": [
+            "rotation"
+          ],
+          "magazine_release": [
+            "position"
+          ]
+        }
+      },
+      "047_RC3": {
+        "seconds": 2.8,
+        "moving_channels": {
+          "righthand": [
+            "position",
+            "rotation"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "magazine": [
+            "position",
+            "rotation"
+          ],
+          "gun_body": [
+            "position",
+            "rotation"
+          ],
+          "camera": [
+            "rotation"
+          ],
+          "magazine_release": [
+            "position"
+          ],
+          "root": [
+            "position",
+            "rotation"
+          ]
+        }
+      }
+    },
+    "reload_empty": {
+      "installed_TaCZ": {
+        "seconds": 3.7,
+        "moving_channels": {
+          "root": [
+            "position",
+            "rotation"
+          ],
+          "bullet_shell": [
+            "position",
+            "rotation",
+            "scale"
+          ],
+          "bullet_and_bolt": [
+            "position",
+            "rotation"
+          ],
+          "striker": [
+            "position"
+          ],
+          "constraint": [
+            "position"
+          ],
+          "righthand": [
+            "position",
+            "rotation"
+          ],
+          "mag_and_lefthand": [
+            "position",
+            "rotation"
+          ],
+          "bullet5": [
+            "scale"
+          ],
+          "bullet_in_mag": [
+            "scale"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "camera": [
+            "rotation"
+          ]
+        }
+      },
+      "047_RC2": {
+        "seconds": 4.1,
+        "moving_channels": {
+          "righthand": [
+            "position"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "magazine": [
+            "position",
+            "rotation"
+          ],
+          "gun_body": [
+            "rotation"
+          ],
+          "magazine_release": [
+            "position"
+          ],
+          "bolt_handle": [
+            "rotation"
+          ]
+        }
+      },
+      "047_RC3": {
+        "seconds": 4.1,
+        "moving_channels": {
+          "righthand": [
+            "position",
+            "rotation"
+          ],
+          "lefthand": [
+            "position",
+            "rotation"
+          ],
+          "magazine": [
+            "position",
+            "rotation"
+          ],
+          "gun_body": [
+            "position",
+            "rotation"
+          ],
+          "camera": [
+            "rotation"
+          ],
+          "magazine_release": [
+            "position"
+          ],
+          "bolt_handle": [
+            "rotation"
+          ],
+          "root": [
+            "position",
+            "rotation"
+          ]
+        }
+      }
+    }
+  },
+  "scope": "Structural staging and channel separation, not a numeric score of artistic quality. No upstream texture or animation keys redistributed."
+}

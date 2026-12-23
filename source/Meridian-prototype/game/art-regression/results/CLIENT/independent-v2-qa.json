@@ -1,0 +1,551 @@
+{
+  "kind": "static asset and release parity; not an actual client view or GPU benchmark",
+  "passed": 85,
+  "failed": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "packaged v1 client/server gameplay baseline identical"
+    },
+    {
+      "status": "PASS",
+      "check": "ALL server gunpack data and registration unchanged",
+      "evidence": {
+        "files": 13,
+        "mismatches": []
+      }
+    },
+    {
+      "status": "PASS",
+      "check": "only model/UV/animation/sound assets allowed to change",
+      "evidence": []
+    },
+    {
+      "status": "PASS",
+      "check": "entire contracts archive byte-identical",
+      "evidence": {
+        "sha256": "c8e69031df31b04aacfedbfd65dcd1c8ca178afca294fbb1031d8d87e0fac317",
+        "entries": 33
+      }
+    },
+    {
+      "status": "PASS",
+      "check": "entire Java17 companion JAR byte-identical",
+      "evidence": {
+        "sha256": "bfc7a4792be978c7f45d01ed51fbfaa902f35e51c6d1ce9b04f22780cea6a76c"
+      }
+    },
+    {
+      "status": "PASS",
+      "check": "all resource paths exact lower-case"
+    },
+    {
+      "status": "PASS",
+      "check": "gun/polaris_geo: finite mesh, parents, nonnegative sizes, all face UV inside atlas"
+    },
+    {
+      "status": "PASS",
+      "check": "gun/polaris_geo: lightweight budget"
+    },
+    {
+      "status": "PASS",
+      "check": "gun/lod/polaris: finite mesh, parents, nonnegative sizes, all face UV inside atlas"
+    },
+    {
+      "status": "PASS",
+      "check": "gun/lod/polaris: lightweight budget"
+    },
+    {
+      "status": "PASS",
+      "check": "gun: all native first/third-person attachment, hand or optical anchors",
+      "evidence": []
+    },
+    {
+      "status": "PASS",
+      "check": "gun: existing pivot/parent/orientation of integration anchors preserved",
+      "evidence": []
+    },
+    {
+      "status": "PASS",
+      "check": "gun: LOD actually reduces cubes"
+    },
+    {
+      "status": "PASS",
+      "check": "attachment/sever24_geo: finite mesh, parents, nonnegative sizes, all face UV inside atlas"
+    },
+    {
+      "status": "PASS",
+      "check": "attachment/sever24_geo: lightweight budget"
+    },
+    {
+      "status": "PASS",
+      "check": "attachment/lod/sever24: finite mesh, parents, nonnegative sizes, all face UV inside atlas"
+    },
+    {
+      "status": "PASS",
+      "check": "attachment/lod/sever24: lightweight budget"
+    },
+    {
+      "status": "PASS",
+      "check": "attachment: all native first/third-person attachment, hand or optical anchors",
+      "evidence": []
+    },
+    {
+      "status": "PASS",
+      "check": "attachment: existing pivot/parent/orientation of integration anchors preserved",
+      "evidence": []
+    },
+    {
+      "status": "PASS",
+      "check": "attachment: LOD actually reduces cubes"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris: model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris: texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris: slot exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris: hud exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris: animation exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris: state_machine exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris: LOD model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris: LOD texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris: model and texture dimensions match"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24: model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24: texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24: slot exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24: LOD model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24: LOD texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24: model and texture dimensions match"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24: real atlas reticle ink centered, corner transparent",
+      "evidence": [
+        [
+          0.0228,
+          236,
+          0
+        ]
+      ]
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_taiga: model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_taiga: texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_taiga: slot exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_taiga: hud exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_taiga: animation exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_taiga: state_machine exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_taiga: LOD model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_taiga: LOD texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_taiga: model and texture dimensions match"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_taiga: model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_taiga: texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_taiga: slot exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_taiga: LOD model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_taiga: LOD texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_taiga: model and texture dimensions match"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_taiga: real atlas reticle ink centered, corner transparent",
+      "evidence": [
+        [
+          0.0228,
+          236,
+          0
+        ]
+      ]
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_night: model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_night: texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_night: slot exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_night: hud exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_night: animation exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_night: state_machine exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_night: LOD model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_night: LOD texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "polaris_night: model and texture dimensions match"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_night: model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_night: texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_night: slot exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_night: LOD model exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_night: LOD texture exact-case exists"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_night: model and texture dimensions match"
+    },
+    {
+      "status": "PASS",
+      "check": "sever24_night: real atlas reticle ink centered, corner transparent",
+      "evidence": [
+        [
+          0.0228,
+          236,
+          0
+        ]
+      ]
+    },
+    {
+      "status": "PASS",
+      "check": "gun/slot/polaris: readable non-empty icon on transparent background",
+      "evidence": {
+        "size": [
+          128,
+          128
+        ],
+        "pixel_fraction": 0.094,
+        "content_bounds": [
+          7,
+          39,
+          122,
+          96
+        ]
+      }
+    },
+    {
+      "status": "PASS",
+      "check": "attachment/slot/sever24: readable non-empty icon on transparent background",
+      "evidence": {
+        "size": [
+          128,
+          128
+        ],
+        "pixel_fraction": 0.193,
+        "content_bounds": [
+          5,
+          35,
+          123,
+          93
+        ]
+      }
+    },
+    {
+      "status": "PASS",
+      "check": "gun/hud/polaris: readable non-empty icon on transparent background",
+      "evidence": {
+        "size": [
+          384,
+          128
+        ],
+        "pixel_fraction": 0.282,
+        "content_bounds": [
+          6,
+          14,
+          378,
+          113
+        ]
+      }
+    },
+    {
+      "status": "PASS",
+      "check": "all 26 original named action states retained",
+      "evidence": []
+    },
+    {
+      "status": "PASS",
+      "check": "physical action clip lengths still match server feed and finish timing"
+    },
+    {
+      "status": "PASS",
+      "check": "animation channels reference present gun/hand/camera bones",
+      "evidence": []
+    },
+    {
+      "status": "PASS",
+      "check": "both native arm channels remain in static_idle"
+    },
+    {
+      "status": "PASS",
+      "check": "both native arm channels remain in draw"
+    },
+    {
+      "status": "PASS",
+      "check": "both native arm channels remain in put_away"
+    },
+    {
+      "status": "PASS",
+      "check": "both native arm channels remain in inspect"
+    },
+    {
+      "status": "PASS",
+      "check": "both native arm channels remain in reload_empty"
+    },
+    {
+      "status": "PASS",
+      "check": "both native arm channels remain in reload_tactical"
+    },
+    {
+      "status": "PASS",
+      "check": "both native arm channels remain in bolt"
+    },
+    {
+      "status": "PASS",
+      "check": "camera recoil channels retained for both shot clips"
+    },
+    {
+      "status": "PASS",
+      "check": "clip time-indexed sound effects link to actual OGG inside clip",
+      "evidence": 24
+    },
+    {
+      "status": "PASS",
+      "check": "actual full gun AND optic geometry changed, not a presentation photo or recolor"
+    },
+    {
+      "status": "PASS",
+      "check": "silhouette moves visibly in at least one fixed orthographic view",
+      "evidence": {
+        "side": {
+          "jaccard": 0.6485,
+          "new_only": 6152,
+          "old_only": 9744
+        },
+        "three_quarter": {
+          "jaccard": 0.7321,
+          "new_only": 5227,
+          "old_only": 6768
+        },
+        "overhead": {
+          "jaccard": 0.8401,
+          "new_only": 3129,
+          "old_only": 1491
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "baseline_outer_sha256": "93f263757d027b4fc1ed9657186c428e6a646374f518e864d5151cafcfa822bd",
+    "candidate_outer_sha256": "9fa5ad290f6bfe0fe2d253cb676aa82d296f0c9f1db864a67cd548cd85bb5eff",
+    "changed_gamepack_paths": [
+      "assets/kordon_precision/geo_models/attachment/lod/sever24.json",
+      "assets/kordon_precision/geo_models/attachment/sever24_geo.json",
+      "assets/kordon_precision/geo_models/gun/lod/polaris.json",
+      "assets/kordon_precision/geo_models/gun/polaris_geo.json",
+      "assets/kordon_precision/textures/attachment/slot/sever24.png",
+      "assets/kordon_precision/textures/attachment/uv/sever24.png",
+      "assets/kordon_precision/textures/attachment/uv/sever24_night.png",
+      "assets/kordon_precision/textures/attachment/uv/sever24_taiga.png",
+      "assets/kordon_precision/textures/gun/hud/polaris.png",
+      "assets/kordon_precision/textures/gun/slot/polaris.png",
+      "assets/kordon_precision/textures/gun/uv/polaris.png",
+      "assets/kordon_precision/textures/gun/uv/polaris_night.png",
+      "assets/kordon_precision/textures/gun/uv/polaris_taiga.png"
+    ],
+    "old_server_files_sha256": {
+      "data/kordon_precision/data/attachments/sever24_data.json": "af92d8d9a74e5d12dfd2ddb8b75c970b9db42ee7514129ab2d69396372042daf",
+      "data/kordon_precision/data/guns/polaris_data.json": "33ce3d40ce148fc9cf08661c883b305c501ce1c7717eab3b2df7b2f726be4416",
+      "data/kordon_precision/index/ammo/aurora_cell.json": "d914025e640330bf9e7039215fd6092cab87dccad4f8f780e277ace167270200",
+      "data/kordon_precision/index/attachments/sever24.json": "16c31a36ab43777a3e4caa8505c2f207df5b0c76f4802060805b5b846928637e",
+      "data/kordon_precision/index/attachments/sever24_night.json": "61a861733b72d44bb46e253c18a5a69969c97fd3dff17396b8c1d8703318f59e",
+      "data/kordon_precision/index/attachments/sever24_taiga.json": "c2a06bfc3ff962802cbecfbafebec9cd7aee9a88a98d346744fe9b6be0d47fe8",
+      "data/kordon_precision/index/guns/polaris.json": "8434576292a7339d18e49915d7e9cb5d6ea2c62f460287aa15d08a0e275d4f12",
+      "data/kordon_precision/recipes/ammo/aurora_cell.json": "268bf4c123608d92433431a9b1dcdd91108a0f6fac7b227003f803ea1f725aee",
+      "data/kordon_precision/recipes/attachment/sever24.json": "6de3ec1b5ed3d8b96837e87602eb68fdb19620cf947ca720cffd57c485c97890",
+      "data/kordon_precision/recipes/gun/polaris.json": "0ed8b53131fb737862fe84da84b04afacca276ca7768a807402b8e82d628218e",
+      "data/kordon_precision/scripts/polaris_cycle.lua": "884b62753c5a8582a90824462aea8c327420ae1e461898486681d2dca1936356",
+      "data/kordon_precision/tacz_tags/attachments/allow_attachments/polaris.json": "db77eefba01b32e776e54d957918050974f598f640cf69bc66a38ac11bb6f8a6",
+      "gunpack.meta.json": "d6c433193292605e4a8160ecd0e980d3b01b2e7689b372386032d79c57cb972e"
+    },
+    "new_server_files_sha256": {
+      "data/kordon_precision/data/attachments/sever24_data.json": "af92d8d9a74e5d12dfd2ddb8b75c970b9db42ee7514129ab2d69396372042daf",
+      "data/kordon_precision/data/guns/polaris_data.json": "33ce3d40ce148fc9cf08661c883b305c501ce1c7717eab3b2df7b2f726be4416",
+      "data/kordon_precision/index/ammo/aurora_cell.json": "d914025e640330bf9e7039215fd6092cab87dccad4f8f780e277ace167270200",
+      "data/kordon_precision/index/attachments/sever24.json": "16c31a36ab43777a3e4caa8505c2f207df5b0c76f4802060805b5b846928637e",
+      "data/kordon_precision/index/attachments/sever24_night.json": "61a861733b72d44bb46e253c18a5a69969c97fd3dff17396b8c1d8703318f59e",
+      "data/kordon_precision/index/attachments/sever24_taiga.json": "c2a06bfc3ff962802cbecfbafebec9cd7aee9a88a98d346744fe9b6be0d47fe8",
+      "data/kordon_precision/index/guns/polaris.json": "8434576292a7339d18e49915d7e9cb5d6ea2c62f460287aa15d08a0e275d4f12",
+      "data/kordon_precision/recipes/ammo/aurora_cell.json": "268bf4c123608d92433431a9b1dcdd91108a0f6fac7b227003f803ea1f725aee",
+      "data/kordon_precision/recipes/attachment/sever24.json": "6de3ec1b5ed3d8b96837e87602eb68fdb19620cf947ca720cffd57c485c97890",
+      "data/kordon_precision/recipes/gun/polaris.json": "0ed8b53131fb737862fe84da84b04afacca276ca7768a807402b8e82d628218e",
+      "data/kordon_precision/scripts/polaris_cycle.lua": "884b62753c5a8582a90824462aea8c327420ae1e461898486681d2dca1936356",
+      "data/kordon_precision/tacz_tags/attachments/allow_attachments/polaris.json": "db77eefba01b32e776e54d957918050974f598f640cf69bc66a38ac11bb6f8a6",
+      "gunpack.meta.json": "d6c433193292605e4a8160ecd0e980d3b01b2e7689b372386032d79c57cb972e"
+    },
+    "models": {
+      "gun/polaris_geo": {
+        "bones": 34,
+        "cubes": 165,
+        "baseline_cubes": 244,
+        "faces": 990,
+        "atlas": [
+          512,
+          512
+        ]
+      },
+      "gun/lod/polaris": {
+        "bones": 34,
+        "cubes": 98,
+        "baseline_cubes": 137,
+        "faces": 588,
+        "atlas": [
+          512,
+          512
+        ]
+      },
+      "attachment/sever24_geo": {
+        "bones": 14,
+        "cubes": 121,
+        "baseline_cubes": 136,
+        "faces": 671,
+        "atlas": [
+          512,
+          512
+        ]
+      },
+      "attachment/lod/sever24": {
+        "bones": 14,
+        "cubes": 69,
+        "baseline_cubes": 72,
+        "faces": 359,
+        "atlas": [
+          512,
+          512
+        ]
+      }
+    },
+    "comparison_silhouettes": {
+      "side": {
+        "jaccard": 0.6485,
+        "new_only": 6152,
+        "old_only": 9744
+      },
+      "three_quarter": {
+        "jaccard": 0.7321,
+        "new_only": 5227,
+        "old_only": 6768
+      },
+      "overhead": {
+        "jaccard": 0.8401,
+        "new_only": 3129,
+        "old_only": 1491
+      }
+    }
+  }
+}

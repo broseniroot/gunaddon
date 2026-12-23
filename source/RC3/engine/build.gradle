@@ -1,0 +1,18 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+version = '1.0.0-rc3'
+group = 'dev.kordon'
+base { archivesName = 'Kordon-Systems' }
+java { toolchain.languageVersion = JavaLanguageVersion.of(17) }
+minecraft { mappings channel: 'official', version: '1.20.1' }
+repositories { flatDir { dirs 'libs' } }
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.23'
+    // Place the user's legitimately obtained file in libs/. The library is not redistributed.
+    compileOnly fg.deobf('local:tacz-forge-1.20.1:1.2.0-hotfix2')
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar.finalizedBy('reobfJar')
+jar { manifest { attributes 'MixinConfigs': 'kordon047.mixins.json', 'Implementation-Title': 'Kordon Systems 047' } }

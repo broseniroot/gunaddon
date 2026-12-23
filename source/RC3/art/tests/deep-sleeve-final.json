@@ -1,0 +1,139 @@
+{
+  "native_frame_poses": 1298,
+  "skin_arm_paths": 5192,
+  "interior_sample_points": 155760,
+  "testing": "30 internal samples up to 85% along actual vanilla sleeve from elbow; 5 positions at each cross-section, including towards the outside edges (74%). The last 15% of palm intentionally excluded. Distal contact can still be legitimate. Ignores natural hand/grip overlap, helper planes, surfaces shallower than 0.10 display units. Scene hull only, not GPU/unknown custom skins.",
+  "sample_points_with_intersection": 0,
+  "worst": [],
+  "zone_counts": {
+    "static_idle/upper": [
+      0,
+      560
+    ],
+    "static_idle/lower": [
+      0,
+      280
+    ],
+    "draw/upper": [
+      0,
+      1760
+    ],
+    "draw/lower": [
+      0,
+      880
+    ],
+    "first_equip/upper": [
+      0,
+      4720
+    ],
+    "first_equip/lower": [
+      0,
+      2360
+    ],
+    "put_away/upper": [
+      0,
+      1360
+    ],
+    "put_away/lower": [
+      0,
+      680
+    ],
+    "bolt_needle/upper": [
+      0,
+      2000
+    ],
+    "bolt_needle/lower": [
+      0,
+      1000
+    ],
+    "recover_eclipse/upper": [
+      0,
+      6240
+    ],
+    "recover_eclipse/lower": [
+      0,
+      3120
+    ],
+    "reload_tactical/upper": [
+      0,
+      5520
+    ],
+    "reload_tactical/lower": [
+      0,
+      2760
+    ],
+    "reload_empty/upper": [
+      0,
+      8000
+    ],
+    "reload_empty/lower": [
+      0,
+      4000
+    ],
+    "reload_eclipse/upper": [
+      0,
+      9360
+    ],
+    "reload_eclipse/lower": [
+      0,
+      4680
+    ],
+    "check_magazine/upper": [
+      0,
+      2400
+    ],
+    "check_magazine/lower": [
+      0,
+      1200
+    ],
+    "inspect_standard/upper": [
+      0,
+      11600
+    ],
+    "inspect_standard/lower": [
+      0,
+      5800
+    ],
+    "inspect_service/upper": [
+      0,
+      15440
+    ],
+    "inspect_service/lower": [
+      0,
+      7720
+    ],
+    "inspect_diagnostic/upper": [
+      0,
+      13520
+    ],
+    "inspect_diagnostic/lower": [
+      0,
+      6760
+    ],
+    "inspect_rare/upper": [
+      0,
+      17360
+    ],
+    "inspect_rare/lower": [
+      0,
+      8680
+    ],
+    "mode_needle_to_echo/upper": [
+      0,
+      1360
+    ],
+    "mode_needle_to_echo/lower": [
+      0,
+      680
+    ],
+    "mode_echo_to_eclipse/upper": [
+      0,
+      2640
+    ],
+    "mode_echo_to_eclipse/lower": [
+      0,
+      1320
+    ]
+  },
+  "counts_by_clip_arm": {}
+}

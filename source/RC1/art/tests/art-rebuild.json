@@ -1,0 +1,15 @@
+{
+  "match": true,
+  "file_count": 26,
+  "changed_or_missing": [],
+  "bbmodels": {
+    "polaris.bbmodel": {
+      "same": true,
+      "sha256": "54f17d14a30f949f412108da28277757e5477a30cf1df3a0e63b5a6488f9a9de"
+    },
+    "horizon24.bbmodel": {
+      "same": true,
+      "sha256": "53f94382bfc380e24a69b2621bcc769b3e998fa1021fe421a4b4acd1edee527d"
+    }
+  }
+}

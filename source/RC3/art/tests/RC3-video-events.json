@@ -1,0 +1,153 @@
+{
+  "frames": 338,
+  "fps": 24,
+  "scope": "studio native game meshes, not in-game footage",
+  "segments": [
+    [
+      0,
+      21,
+      "needle",
+      "draw",
+      "ДОСТАВАНИЕ"
+    ],
+    [
+      21,
+      24,
+      "needle",
+      "static_idle",
+      "ВЕС И ПЕРЕХВАТ"
+    ],
+    [
+      24,
+      168,
+      "needle",
+      "inspect_standard",
+      "ОСМОТР МАРКИРОВОК"
+    ],
+    [
+      168,
+      236,
+      "needle",
+      "reload_tactical",
+      "СМЕНА МАГАЗИНА"
+    ],
+    [
+      236,
+      252,
+      "needle",
+      "mode_needle_to_echo",
+      "ВЫХОД ДАТЧИКА"
+    ],
+    [
+      252,
+      267,
+      "echo",
+      "static_idle",
+      "ЭХО · ВЕРХНИЙ МОДУЛЬ"
+    ],
+    [
+      267,
+      299,
+      "echo",
+      "mode_echo_to_eclipse",
+      "УКЛАДКА ДАТЧИКА"
+    ],
+    [
+      299,
+      312,
+      "eclipse",
+      "bipod_deploy",
+      "РАСКРЫТИЕ ОПОРЫ"
+    ],
+    [
+      312,
+      338,
+      "eclipse",
+      "static_idle",
+      "ЗАТМЕНИЕ · ПОЛНАЯ ПОЗА"
+    ]
+  ],
+  "audio_events": [
+    [
+      0.0935,
+      "draw"
+    ],
+    [
+      1.48,
+      "inspect_movement"
+    ],
+    [
+      3.94,
+      "inspect_movement"
+    ],
+    [
+      7.532,
+      "magazine_release"
+    ],
+    [
+      8.008,
+      "magazine_removal"
+    ],
+    [
+      9.072,
+      "magazine_insertion"
+    ],
+    [
+      9.324,
+      "magazine_click"
+    ],
+    [
+      9.8658,
+      "mode_selector"
+    ],
+    [
+      9.9893,
+      "echo_sensor_open"
+    ],
+    [
+      10.2623,
+      "scope_cover"
+    ],
+    [
+      10.4508,
+      "bolt_lock"
+    ],
+    [
+      11.19,
+      "mode_selector"
+    ],
+    [
+      11.437,
+      "echo_sensor_close"
+    ],
+    [
+      11.983,
+      "eclipse_panel_open"
+    ],
+    [
+      12.36,
+      "eclipse_ready"
+    ],
+    [
+      12.596,
+      "bipod_deploy"
+    ]
+  ],
+  "source_sha256": {
+    "draw": "fb86eb56f64edd91f87a126a5efe252cc6a02c4afc268fe4585487bc4c6ba9c7",
+    "inspect_movement": "57d3ce3d57d744252bfd39c18799f44676a7aaf2ed875b230f3a96dc87ef2866",
+    "magazine_release": "689de40e12ec967e47d7bc99ad8c3bc281ee604b59ec896867f783117cf72532",
+    "magazine_removal": "973e87bd4401f2de04a96e35e44bf63c375d513e9f8caa12533f467b5d50bffd",
+    "magazine_insertion": "dd894d30964f25b03dac40899cb08f6c681de3cf4eb018ad38b7973b006a8840",
+    "magazine_click": "4f49ff6a321d12dedcd6fbd6d0644ef4675f4d45fb7cb5f5df932790af79db41",
+    "mode_selector": "0f6f639039e460325c3c083458a971d23acfe593ad976f7ca4215bc6728a2ffc",
+    "echo_sensor_open": "322e83823756c80423ef69fcf2aceaff2930ee51757edcf0fe184c90361169ab",
+    "scope_cover": "7b0848b54bab20f4be3f90b3d3b3c62cbd9b0ccd038caeabd92b7e926bbb5917",
+    "bolt_lock": "9f512b44becf6bc17ff0ec6741c147306558b9e4d08951047e739c5e3c4a5fb7",
+    "echo_sensor_close": "78ae892d9f7221e468eb05f58e02bd24b0eb6b6e97f97aeff7d743c942ba7a4f",
+    "eclipse_panel_open": "2921ab9d77cd7c17e09cc1bf8d054f0cdbebdaf8abe9a880cecf74c58e6614a8",
+    "eclipse_ready": "7d90000ea3f1899dc16d7eb12ceb8b438f9a5a23f84708d39440fcb2d8e6a056",
+    "bipod_deploy": "18babe601b04cd83785a179231bd8a0d5a513c91c4947a43ed86d7846e49febc"
+  },
+  "voice": false
+}

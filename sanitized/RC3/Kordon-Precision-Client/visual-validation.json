@@ -1,0 +1,110 @@
+{
+  "exported_pack_files": 32,
+  "canonical_sha256sum_list_hash": "efaa8749045ccfce72104dda63c8a09316303a972960bef6aab01d7b2fae8289",
+  "triangle_counts_including_hidden_helpers": {
+    "needle": {
+      "near": {
+        "gun": 4408,
+        "attachment": 1114
+      },
+      "LOD": {
+        "gun": 1042,
+        "attachment": 368
+      }
+    },
+    "echo": {
+      "near": {
+        "gun": 4408,
+        "attachment": 1114
+      },
+      "LOD": {
+        "gun": 1042,
+        "attachment": 368
+      }
+    },
+    "eclipse": {
+      "near": {
+        "gun": 4408,
+        "attachment": 1114
+      },
+      "LOD": {
+        "gun": 1042,
+        "attachment": 368
+      }
+    }
+  },
+  "native_clip_and_alias_count": 76,
+  "required_clip_names": 45,
+  "actual_sampled_keys": 7454,
+  "mechanical_event_ids": [
+    "archive",
+    "bipod_deploy",
+    "bipod_retract",
+    "bolt_lock",
+    "bolt_movement",
+    "bolt_return",
+    "bolt_unlock",
+    "breath_hold",
+    "breath_recovery",
+    "casing_ejection",
+    "cooling_end",
+    "cooling_loop",
+    "cooling_start",
+    "diagnostic_startup",
+    "draw",
+    "echo_sensor_close",
+    "echo_sensor_open",
+    "eclipse_cancel",
+    "eclipse_panel_close",
+    "eclipse_panel_open",
+    "eclipse_panel_unlock",
+    "eclipse_ready",
+    "first_equip",
+    "inspect_movement",
+    "magazine_check",
+    "magazine_click",
+    "magazine_insertion",
+    "magazine_release",
+    "magazine_removal",
+    "mode_selector",
+    "power_on_electronics",
+    "put_away",
+    "scope_cover",
+    "scope_zoom_down",
+    "scope_zoom_up"
+  ],
+  "pass": [
+    "needle/gun/False has valid rig and mandatory display anchors",
+    "needle/gun/True has valid rig and mandatory display anchors",
+    "needle/attachment/False has valid rig and mandatory display anchors",
+    "needle/attachment/True has valid rig and mandatory display anchors",
+    "needle native optic aperture+view hooks",
+    "echo/gun/False has valid rig and mandatory display anchors",
+    "echo/gun/True has valid rig and mandatory display anchors",
+    "echo/attachment/False has valid rig and mandatory display anchors",
+    "echo/attachment/True has valid rig and mandatory display anchors",
+    "echo native optic aperture+view hooks",
+    "eclipse/gun/False has valid rig and mandatory display anchors",
+    "eclipse/gun/True has valid rig and mandatory display anchors",
+    "eclipse/attachment/False has valid rig and mandatory display anchors",
+    "eclipse/attachment/True has valid rig and mandatory display anchors",
+    "eclipse native optic aperture+view hooks",
+    "needle near+LOD triangle budgets",
+    "echo near+LOD triangle budgets",
+    "eclipse near+LOD triangle budgets",
+    "All animation targets exist in native render rigs",
+    "All 35 distinct mechanical audio cue names resolve; no second shot audio in timeline",
+    "Recorded 3.4-second cooling tail scheduled exactly once at t=0.32 in non-looping transition; visual loop never retriggers it",
+    "45 contract clip names are present",
+    "Five distinctly painted 512x512 skins",
+    "Blockbench polaris: original editable cuboids, hierarchy, all five skins",
+    "All native clip/alias names present in editable body workbook",
+    "Blockbench horizon24: original editable cuboids, hierarchy, all five skins"
+  ],
+  "not_tested_here": [
+    "Vega 8 FPS",
+    "Minecraft graphical hand placement",
+    "client/server gameplay"
+  ],
+  "images": "CPU and Blender geometry renders; F/G include preview arm sleeves, not screenshots or actual player skins"
+}

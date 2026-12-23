@@ -1,0 +1,18 @@
+{
+  "before_entities": 1104,
+  "after_entities": 1090,
+  "missing_by_type": {
+    "minecraft:tropical_fish": 3,
+    "minecraft:item": 21,
+    "minecraft:bat": 1,
+    "minecraft:axolotl": 1,
+    "minecraft:skeleton": 1
+  },
+  "new_by_type": {
+    "minecraft:item": 9,
+    "minecraft:bee": 4
+  },
+  "missing_persistent_or_transport_by_type": {},
+  "parse_errors_before": 0,
+  "parse_errors_after": 0
+}

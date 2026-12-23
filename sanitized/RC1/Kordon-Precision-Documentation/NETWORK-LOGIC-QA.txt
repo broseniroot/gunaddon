@@ -1,0 +1,3 @@
+PASS loopback RTT profile=200ms actual TCP; fast user release 1, held series 2, duplicate messages 0 extra; bank=2. No Forge client.
+PASS loopback RTT profile=350ms actual TCP; fast user release 1, held series 2, duplicate messages 0 extra; bank=2. No Forge client.
+PASS loopback RTT profile=800ms actual TCP; fast user release 1, held series 2, duplicate messages 0 extra; bank=2. No Forge client.

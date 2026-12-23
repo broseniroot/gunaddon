@@ -1,0 +1,44 @@
+{
+  "frames": 196,
+  "duration": 9.8,
+  "video": "H.264 960x480 20 fps",
+  "audio": "AAC 44.1 kHz mono",
+  "decoded_frame_samples_against_source": [
+    {
+      "time": 0.25,
+      "mean_abs_rgb_error": 1.982
+    },
+    {
+      "time": 1.5,
+      "mean_abs_rgb_error": 2.018
+    },
+    {
+      "time": 2.75,
+      "mean_abs_rgb_error": 2.072
+    },
+    {
+      "time": 4.0,
+      "mean_abs_rgb_error": 2.098
+    },
+    {
+      "time": 5.25,
+      "mean_abs_rgb_error": 2.172
+    },
+    {
+      "time": 6.5,
+      "mean_abs_rgb_error": 2.156
+    },
+    {
+      "time": 7.75,
+      "mean_abs_rgb_error": 2.131
+    },
+    {
+      "time": 9.0,
+      "mean_abs_rgb_error": 1.965
+    }
+  ],
+  "decoded_audio_source_correlation": 0.99323,
+  "audio_peak_dbfs": -7.52,
+  "audio_rms_dbfs": -31.82,
+  "in_game_recording": false
+}

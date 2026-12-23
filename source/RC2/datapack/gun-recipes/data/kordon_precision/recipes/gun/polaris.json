@@ -1,0 +1,44 @@
+{
+  "type": "tacz:gun_smith_table_crafting",
+  "materials": [
+    {
+      "item": {
+        "item": "minecraft:paper",
+        "type": "forge:partial_nbt",
+        "nbt": "{kp047_document:\"prototype\"}"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "minecraft:netherite_ingot"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "minecraft:diamond"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "count": 12
+    },
+    {
+      "item": {
+        "item": "minecraft:quartz"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "kordon_precision:polaris",
+    "attachments": {
+      "scope": "kordon_precision:horizon24"
+    }
+  }
+}

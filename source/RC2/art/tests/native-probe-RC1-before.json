@@ -1,0 +1,53 @@
+{
+  "scope": "RC1-before",
+  "frame_count": 430,
+  "contact_errors_in_model_coordinates": {
+    "bolt_needle": {
+      "locked_window_samples": 11,
+      "median_locator_error": 2.028507,
+      "max_locator_error": 2.229971
+    },
+    "recover_eclipse": {
+      "locked_window_samples": 11,
+      "median_locator_error": 3.065297,
+      "max_locator_error": 3.219772
+    },
+    "reload_tactical": {
+      "locked_window_samples": 23,
+      "median_locator_error": 2.137851,
+      "max_locator_error": 2.83206
+    },
+    "reload_empty": {
+      "locked_window_samples": 34,
+      "median_locator_error": 2.811758,
+      "max_locator_error": 3.748569
+    },
+    "reload_eclipse": {
+      "locked_window_samples": 39,
+      "median_locator_error": 3.426489,
+      "max_locator_error": 4.660108
+    }
+  },
+  "native_sampled_skin_vertices": {
+    "classic_right": {
+      "native_samples": 98,
+      "min_distinct_sleeve_and_body_vertices": 16
+    },
+    "classic_left": {
+      "native_samples": 98,
+      "min_distinct_sleeve_and_body_vertices": 16
+    },
+    "slim_right": {
+      "native_samples": 98,
+      "min_distinct_sleeve_and_body_vertices": 16
+    },
+    "slim_left": {
+      "native_samples": 98,
+      "min_distinct_sleeve_and_body_vertices": 16
+    }
+  },
+  "static_cuboids_actual_compiled_vertices": 0,
+  "maximum_compiled_vertex_error_from_art_surfaces": 0,
+  "interpretation": "Game art units, not real dimensions; compares wrist control with intentional exterior artistic contact anchor, not visible finger surface. Offline vanilla geometry, no live player/controller/graphics.",
+  "notes": "NativePosition/renderer transforms genuinely sampled: hard-clipping not universally excluded, especially with custom skins/modifiers."
+}

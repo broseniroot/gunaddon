@@ -1,0 +1,73 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "text": "3. Забытый склад",
+      "color": "aqua"
+    },
+    "description": {
+      "text": "Собери в инвентаре 6 кристаллов призмарина, 8 осколков аметиста и компас. Припасами можно пользоваться дальше.",
+      "color": "gray"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "freight": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:prismarine_crystals"
+            ],
+            "count": {
+              "min": 6
+            }
+          },
+          {
+            "items": [
+              "minecraft:amethyst_shard"
+            ],
+            "count": {
+              "min": 8
+            }
+          },
+          {
+            "items": [
+              "minecraft:compass"
+            ]
+          }
+        ],
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "kordon_precision:white/records": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "freight"
+    ]
+  ],
+  "rewards": {
+    "experience": 14,
+    "function": "kordon_precision:journal/store"
+  },
+  "parent": "kordon_precision:white/records"
+}

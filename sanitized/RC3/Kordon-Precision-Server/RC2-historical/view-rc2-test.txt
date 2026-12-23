@@ -1,0 +1,1 @@
+PASS 1315 047 presentation/curve/state invariants; pure Java logic; NOT a graphic Minecraft launch.

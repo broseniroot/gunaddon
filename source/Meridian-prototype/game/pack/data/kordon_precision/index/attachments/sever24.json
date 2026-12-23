@@ -1,0 +1,8 @@
+{
+  "name": "kordon_precision.sever24.name",
+  "tooltip": "kordon_precision.sever24.desc",
+  "display": "kordon_precision:sever24_display",
+  "data": "kordon_precision:sever24_data",
+  "type": "scope",
+  "sort": 64
+}

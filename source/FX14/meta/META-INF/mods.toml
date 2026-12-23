@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="CC0-1.0"
+[[mods]]
+modId="kordon_ribbon14"
+version="0.14.0"
+displayName="Polaris: Eclipse Ribbon"
+displayTest="IGNORE_ALL_VERSION"
+description="Cosmetic, depth-tested afterimage for the Eclipse presentation cue."
+[[dependencies.kordon_ribbon14]]
+modId="kordon_precision"
+mandatory=true
+versionRange="[1.0.0-rc3]"
+ordering="AFTER"
+side="CLIENT"
+[[dependencies.kordon_ribbon14]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

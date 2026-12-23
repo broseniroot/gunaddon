@@ -1,0 +1,118 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": {
+      "text": "3. Потерянный конвой",
+      "color": "aqua"
+    },
+    "description": {
+      "text": "Найди подводный клад/сундук груза, или собери 16 медных слитков, 8 железных и 4 аметиста.",
+      "color": "gray"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "cargo": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "minecraft:chests/shipwreck_supply",
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "kordon_precision:eclipse/object17": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "cache": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "minecraft:chests/buried_treasure",
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "kordon_precision:eclipse/object17": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "recovery": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:copper_ingot"
+            ],
+            "count": {
+              "min": 16
+            }
+          },
+          {
+            "items": [
+              "minecraft:iron_ingot"
+            ],
+            "count": {
+              "min": 8
+            }
+          },
+          {
+            "items": [
+              "minecraft:amethyst_shard"
+            ],
+            "count": {
+              "min": 4
+            }
+          }
+        ],
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "kordon_precision:eclipse/object17": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cargo",
+      "cache",
+      "recovery"
+    ]
+  ],
+  "rewards": {
+    "experience": 15,
+    "function": "kordon_precision:eclipse/convoy"
+  },
+  "parent": "kordon_precision:eclipse/object17"
+}

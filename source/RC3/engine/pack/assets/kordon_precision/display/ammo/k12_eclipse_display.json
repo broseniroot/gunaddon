@@ -1,0 +1,11 @@
+{
+  "model": "kordon_precision:ammo/k12_eclipse",
+  "texture": "kordon_precision:ammo/k12_eclipse",
+  "slot": "kordon_precision:ammo/k12_eclipse_slot",
+  "shell": {
+    "model": "kordon_precision:ammo/k12_eclipse_shell",
+    "texture": "kordon_precision:ammo/k12_eclipse"
+  },
+  "tracer_color": "#D88B25",
+  "hit_block_particle_count": 1
+}
