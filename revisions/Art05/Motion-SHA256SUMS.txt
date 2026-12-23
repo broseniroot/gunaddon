@@ -1,5 +1,0 @@
-4f77a3649ab644f909dc1bf8214edbae4e0467b076bccfb49ca0fb14a047438d  Polaris-Art5-Audio-Credits.md
-886bf045c595cfb7e7881742f5d8189b49783746170f9cc6199581e5147262b0  Polaris-Art5-Demo.mp4
-20aa9273560994f40e7cf96cd05f57bbe20f5b7b4bbfedb5409ab7d5541e1969  Polaris-Art5-Motion-Notes-RU.md
-c74618230767eec9c4c938b533f7c3c34df8248876194a86aec0a4e08fe3073a  Polaris-Art5-Motion-Studio.html
-ead08e688057b577efe893b62e8a4a07acccce2454ec4527663b1d99e861effc  Polaris-Art5-Optics.jpg

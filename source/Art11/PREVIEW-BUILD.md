@@ -1,1 +1,0 @@
-build.py лежит в каталоге polaris-art11 рядом с исходным polaris-art10. Требуется Python 3.9+, Pillow, NumPy. PNG в native можно редактировать отдельно.

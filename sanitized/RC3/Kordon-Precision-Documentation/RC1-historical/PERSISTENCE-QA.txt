@@ -1,7 +1,0 @@
-Kordon Systems SHA256: d3c22d23decf13c723755794a59b75e782f1213016c36a8c86343d3fbde3e804
-Done (7.714s)! For help, type "help"
-LIBRA047 PASS reopened actual region chest contains original gun
-LIBRA047 PASS reopened actual region: UUID persisted
-LIBRA047 PASS reopened actual region: special bank, skin, unlock and stats persisted
-LIBRA047 REOPEN COMPLETE assertions=3
-ThreadedAnvilChunkStorage: All dimensions are saved

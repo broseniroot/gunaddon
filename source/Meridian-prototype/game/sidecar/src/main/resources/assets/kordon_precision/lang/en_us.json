@@ -1,8 +1,0 @@
-{
-  "hud.kordon_precision.sever": "SIGHT",
-  "hud.kordon_precision.hold": "HOLD",
-  "hud.kordon_precision.rec": "REST",
-  "hud.kordon_precision.rest": "BRACED",
-  "hud.kordon_precision.low": "PRONE",
-  "hud.kordon_precision.move": "MOVE"
-}

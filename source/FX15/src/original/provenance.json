@@ -1,7 +1,0 @@
-{
-  "geo_models/gun/polaris_eclipse_geo.json": "79bbf2cd4c633a51500f8ca55e9a89c297f59efc5d99388f9a73e3ce65408b33",
-  "geo_models/attachment/horizon24_eclipse_geo.json": "9ed10b589b4e2ae242fa6846024dcde549df9b5af26f26dfb9ef3b7184986fb9",
-  "textures/gun/uv/polaris.png": "0a03291ff46a072720110a7255cee2e814e74fa52a96e436b136b88b4948b756",
-  "textures/attachment/uv/horizon24.png": "354f6fb3756429c076fa096bf490187e0cfee55c9f7504833595840d646e49bf",
-  "animations/polaris.animation.json": "c31a4d4a3833409fe0355a35745cd9e4ac05c2ded857230fdcaba8b88d187322"
-}

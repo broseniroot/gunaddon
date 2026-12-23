@@ -1,3 +1,0 @@
-PASS original Sponge 0.8.5 transformed AnimateGeoItemRenderer in memory; verified 1 callback(s) in resulting native class.
-PASS original Sponge 0.8.5 transformed GunItemRendererWrapper in memory; verified 2 callback(s) in resulting native class.
-COMPLETE genuine CLIENT-side Mixin transformation, required-injection checks; not a running graphical game.

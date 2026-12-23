@@ -1,4 +1,0 @@
-PASS installed 1.20.1 native lightmap rebuild calls exact static 047 hook (2 sites)
-PASS installed TaCZ mechanical audio method descriptor matches mixin
-PASS release JAR retains both dev and SRG explicit selectors
-COMPLETE 3 client ABI/static checks; no OpenGL, no screen or dynamic mixin proof.

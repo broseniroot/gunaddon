@@ -1,4 +1,0 @@
-3e9222a8defced08405ca707d9f4688b28690f03b0db7098a73c97767f311ca7  Kordon-Precision-Art8-Client-Patch.zip
-d6451fc19053c22d8230535cdaa2f9ca3a5674899f3d48df740de21dbe757e32  Polaris-Art8-Comparison.png
-0114d971a43e2be2e54cb5b070562eed21a59d23a3419a38c33620178f8887a9  Polaris-Art8-Design-Source.zip
-a8d40a23ae2048100d5d1f6df8c81cb9c391edfdc0d0cee9ff7e6c21ed129cf3  Polaris-Art8-Glass.html

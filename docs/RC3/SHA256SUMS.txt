@@ -1,3 +1,0 @@
-5d65c8d407fc7bafd8788b9ad5b2d2d2af1fcc371d76e978824b6cacf6353526  Kordon-Systems.jar
-284af4a3533804cc78ce3d18237b4d99b6e3482e91111c2e2f02338cc2a34ed7  Kordon-Precision.zip
-7d68b98eff137a5f19ef1d0e3fb5564ad82413a712191d7e95132b78b0ae2a3e  Kordon-Expedition.zip

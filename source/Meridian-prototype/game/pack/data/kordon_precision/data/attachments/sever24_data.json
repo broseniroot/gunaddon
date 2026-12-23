@@ -1,9 +1,0 @@
-{
-  "weight": 0.65,
-  "ads": {
-    "addend": 0.075
-  },
-  "aim_inaccuracy": {
-    "multiplier": 0.86
-  }
-}

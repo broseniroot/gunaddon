@@ -1,6 +1,0 @@
-PASS native TaCZ geometry gun/polaris_geo, Bedrock 1.12.0, 34 bones, 165 cubes
-PASS native TaCZ geometry gun/lod/polaris, Bedrock 1.12.0, 34 bones, 98 cubes
-PASS native TaCZ geometry attachment/sever24_geo, Bedrock 1.12.0, 14 bones, 121 cubes
-PASS native TaCZ geometry attachment/lod/sever24, Bedrock 1.12.0, 14 bones, 69 cubes
-PASS native TaCZ animation parser 26 clips, 99 channels, 1314 keyframes, 24 sound events
-JVM: 127.0.0.1; native serializers only; not a running game client.

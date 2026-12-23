@@ -1,9 +1,0 @@
-# Isolated Forge runtime fixture
-
-**Never install the QA mod on or next to a working game.** It preloads a small test chunk, places a test block, creates a Forge FakePlayer with synthetic UUID, and stops the dedicated server when done. Only use a sandbox copy. It never connects to private-host or any network service. Test output is emitted as `LIBRA047`. No authentication details are required.
-
-1. Install the pack and Kordon-Systems on a disposable 1.20.1 Forge 47.4.23 + TaCZ 1.2.0-hotfix2 server with a separate save and loopback port.
-2. Compile with `python tests/nativeqa/build.py --server /copy --client-srg /local/client-srg.jar --systems artifacts/Kordon-Systems.jar --out /copy/mods/Real-047-QA.jar`; add `--ecj /local/ecj.jar` if javac is unavailable. External game binaries are not supplied. Do not ship the QA mod with any pack.
-3. Launch that copy with Java 17. Compare `LIBRA047` lines. The first native input uses real server ticks. The 100-entity batch uses an accelerated **isolated item clock** but actual native objects and real world insertion; it is not a graphical client, real-time endurance, FPS or human playthrough test. The ordinary server and player worlds must never be used for this test.
-
-The fixture posts real TaCZ damage pre-events to check game PvP/boss bounds; these are not a duel or a live boss fight. A real indexed Minecraft creature and a second otherwise matching creature wearing an actual diamond chest item are used to compare health. The stand checks that the native raycast selects the intended entity, that a protected destination remains unharmed, and that no neighbour chunk is loaded by a projectile. The chunk ticket (in this disposable fixture only) is released after testing. Restart with JVM property `-Dkp047QA=readpersist` to re-open the real saved test chest and verify the UUID, ammunition, skin, unlocks and counts; the program stops the server after the second check as well.

@@ -1,1 +1,0 @@
-PASS 229 checks; 105 consecutive NEEDLE actions, separate magazines, replay/abort/transfer/overheat. Simulated Java state machine, not a graphical client.

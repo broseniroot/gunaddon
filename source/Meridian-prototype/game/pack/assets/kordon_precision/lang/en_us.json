@@ -1,7 +1,0 @@
-{
-  "kordon_precision.polaris.name": "KSV-12 Polaris",
-  "kordon_precision.polaris.desc": "Expedition series. Bundled North-24 optic; five Aurora cells.",
-  "kordon_precision.aurora_cell.name": "Aurora cell",
-  "kordon_precision.sever24.name": "North-24",
-  "kordon_precision.sever24.desc": "Five optical steps. Readout uses game blocks."
-}

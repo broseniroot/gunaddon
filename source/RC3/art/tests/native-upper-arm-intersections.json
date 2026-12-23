@@ -1,9 +1,0 @@
-{
-  "native_frame_poses": 98,
-  "skin_arm_paths": 392,
-  "interior_sample_points": 5880,
-  "testing": "15 points in central upper 42% of each standard/slim sleeve. Ignores natural hand/grip overlap, helper planes, surfaces shallower than 0.10 display units. Scene hull only, not GPU/unknown custom skins.",
-  "sample_points_with_intersection": 0,
-  "worst": [],
-  "counts_by_clip_arm": {}
-}

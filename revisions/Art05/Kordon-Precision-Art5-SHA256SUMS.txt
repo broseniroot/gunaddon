@@ -1,7 +1,0 @@
-634ad539e35e657b941da451055d4a2d95fc29e1d8c8b0b9c43ef9b645e91bc8  Kordon-Precision-Art5-Client.zip
-491a5247d9d623173b429945a1d4d37423a32bb4b010351979c9db0b5d358b25  Kordon-Precision-Art5-Model-Source.zip
-df208162f427de74fc774f6a4418a7c1f3b88b20517b9e8966564eecb8ddc52d  Polaris-047-Art5-3D.html
-eb4f73e84230eff5130b2af6cf91725d2b02e3061379b9bd08fd1478963587e2  Polaris-Art5-Echo.jpg
-bff28aa1cbeb87bf905bad0ca0a1904ae5123925c768d673e8facd8670759af2  Polaris-Art5-Fixes-01-03.jpg
-28ebcea07893dbf3b4f433589e6a374d32783944b5d35f572671827a1d1efc45  Polaris-Art5-Fixes-04-06.jpg
-3386ec9378f6d09d10760bdd6f29e0c0b227b33f3bc6842fc2e32bc6d4d72aae  Polaris-Art5-Report-RU.md

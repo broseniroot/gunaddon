@@ -1,1 +1,0 @@
-PASS: verify-only, apply, reapply, rollback, upgrade actual prior package, hash mismatch, collision, interrupted journal recovery; settings and saves unchanged. EXACT CANDIDATE
